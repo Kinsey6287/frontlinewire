@@ -1,10 +1,1189 @@
 {
-  "last_updated": "2026-12-21T03:19:16.906455+00:00",
-  "story_count": 13581,
-  "new_this_run": 110,
+  "last_updated": "2026-12-21T11:24:19.324067+00:00",
+  "story_count": 13649,
+  "new_this_run": 227,
   "feed_count": 53,
   "retention_days": 30,
   "stories": [
+    {
+      "title": "Trains return to key Crimea bridge after Ukraine attack: Russia",
+      "summary": "Kyiv has heavily targeted the 19km road-and-rail link, a symbol of Russia's annexation of the peninsula.",
+      "url": "https://www.straitstimes.com/world/europe/trains-return-to-key-crimea-bridge-after-ukraine-attack-russia",
+      "published": "2026-12-21T19:13:00+08:00",
+      "source": "Straits Times",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "European investigators visit Serbia after explosives factory blasts kill 16 people",
+      "summary": "Serbia has sought assistance to help establish the cause of a series of blasts at an explosives factory that killed 16 people.",
+      "url": "https://www.straitstimes.com/world/europe/european-investigators-visit-serbia-after-explosives-factory-blasts-kill-16-people",
+      "published": "2026-12-21T19:05:00+08:00",
+      "source": "Straits Times",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Italy considers joining plan for Rwanda migrant deportation hub",
+      "summary": "ROME, Dec 21 - Italy could join five other EU countries as part of a plan to send rejected asylum seekers to a deportation hub in Rwanda, Interior Undersecretary Nicola Molteni said on Monday.",
+      "url": "https://www.straitstimes.com/world/europe/italy-considers-joining-plan-for-rwanda-migrant-deportation-hub",
+      "published": "2026-12-21T18:52:01+08:00",
+      "source": "Straits Times",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Egypt's president and Israeli PM discuss Gaza in phone call, Egyptian presidency says",
+      "summary": "DUBAI, Dec 21 - Egyptian President Abdel Fattah al-Sisi and Israel's new prime minister, Gadi Eisenkot, discussed Gaza in a phone call, the Egyptian presidency said on Monday, amid stalled efforts to ",
+      "url": "https://www.straitstimes.com/world/middle-east/egypts-president-and-israeli-pm-discuss-gaza-in-phone-call-egyptian-presidency-says",
+      "published": "2026-12-21T18:51:55+08:00",
+      "source": "Straits Times",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Lebanese judge issues new arrest warrants over 2020 port blast, including former army chief",
+      "summary": "BEIRUT, Dec 21 - A Lebanese judge issued new arrest warrants for at least four former officials on Monday in connection with a probe into the devastating 2020 Beirut port blast, including the former h",
+      "url": "https://www.straitstimes.com/world/middle-east/lebanese-judge-issues-new-arrest-warrants-over-2020-port-blast-including-former-army-chief",
+      "published": "2026-12-21T18:46:09+08:00",
+      "source": "Straits Times",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "France's Macron to visit French UN troops deployed in south Lebanon",
+      "summary": "BEIRUT, Dec 21 - French President Emmanuel Macron will travel to Lebanon on Monday, where he will visit French troops deployed as part of a United Nations peacekeeping mission whose mandate is set to ",
+      "url": "https://www.straitstimes.com/world/europe/frances-macron-to-visit-french-un-troops-deployed-in-south-lebanon",
+      "published": "2026-12-21T18:40:51+08:00",
+      "source": "Straits Times",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "EU investigators to arrive in Serbia to probe deadly munitions factory blast",
+      "summary": "BELGRADE, Dec 21 - European Union prosecutors are expected in Serbia on Monday to help investigate the cause of a blast at an explosives factory that killed 16 people.",
+      "url": "https://www.straitstimes.com/world/europe/eu-investigators-to-arrive-in-serbia-to-probe-deadly-munitions-factory-blast",
+      "published": "2026-12-21T18:18:14+08:00",
+      "source": "Straits Times",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Russia says it will ferry passengers to and from Crimea by boat after Ukrainian bridge strike",
+      "summary": "Limited rail traffic is using the bridge after Ukraine's attacks.",
+      "url": "https://www.straitstimes.com/world/europe/russia-says-it-will-ferry-passengers-to-and-from-crimea-by-boat-after-ukrainian-bridge-strike",
+      "published": "2026-12-21T18:12:45+08:00",
+      "source": "Straits Times",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Ukraine regains another 100 sq km on east front, senior commander says",
+      "summary": "KYIV, Dec 21 - Ukraine regained another 100 sq km (40 sq miles) of land in the eastern Donetsk and Luhansk regions in the final stage of its Vivaldi operation to push back Russian forces, a senior mil",
+      "url": "https://www.straitstimes.com/world/europe/ukraine-regains-another-100-sq-km-on-east-front-senior-commander-says",
+      "published": "2026-12-21T17:23:37+08:00",
+      "source": "Straits Times",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Saudi Arabia says one killed, two wounded in attack on Jazan port",
+      "summary": "Dec 21 - A worker was killed and two others were wounded after a hostile projectile struck part of a pier at Saudi Arabia's Jazan port on Sunday, state news agency SPA reported on Monday, citing an en",
+      "url": "https://www.straitstimes.com/world/middle-east/saudi-arabia-says-one-killed-two-wounded-in-attack-on-jazan-port",
+      "published": "2026-12-21T17:17:49+08:00",
+      "source": "Straits Times",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "How migration pushed Europe to cut deals with Libya's Haftars",
+      "summary": "BRUSSELS, Dec 21 - Picked up at sea by armed coastguards in January, South Sudanese migrant Nyajimma languished in a Libyan detention centre, sharing a single cell with more than 60 women and children",
+      "url": "https://www.straitstimes.com/world/europe/how-migration-pushed-europe-to-cut-deals-with-libyas-haftars",
+      "published": "2026-12-21T17:06:38+08:00",
+      "source": "Straits Times",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "France’s Jean-Noel Barrot says he entered Gaza briefly, a first for a foreign minister since the war",
+      "summary": "He accompanied seven trucks into Gaza that will provide tents by France for Palestinian families.",
+      "url": "https://www.straitstimes.com/world/middle-east/frances-jean-noel-barrot-enters-gaza-briefly-first-for-a-foreign-minister-since-war",
+      "published": "2026-12-21T17:04:00+08:00",
+      "source": "Straits Times",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "In Kharkiv’s streets, residents feel hunted by Russian drones",
+      "summary": "Residents complain of feeling hunted as drones careen particularly into city buses, cars or other civilian vehicles.",
+      "url": "https://www.straitstimes.com/world/europe/in-kharkivs-streets-residents-feel-hunted-by-russian-drones",
+      "published": "2026-12-21T16:18:39+08:00",
+      "source": "Straits Times",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "WHO chief says violence means Congo’s Ebola outbreak could last at least until vaccine is ready",
+      "summary": "Since the Ebola outbreak in May, more than 13,500 people have been infected, half of whom have died.",
+      "url": "https://www.straitstimes.com/world/who-chief-says-violence-could-prolong-record-ebola-outbreak-until-vaccines-treatments-are-ready",
+      "published": "2026-12-21T16:05:00+08:00",
+      "source": "Straits Times",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Australian comedians say planted tracking device on British aircraft carrier",
+      "summary": "The comedians said they were invited onto the ship by a media liaison officer with the British navy.",
+      "url": "https://www.straitstimes.com/world/australian-comedians-say-planted-tracking-device-on-british-aircraft-carrier",
+      "published": "2026-12-21T15:46:00+08:00",
+      "source": "Straits Times",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "PM Shehbaz, Oman’s sultan hold delegation-level meeting at presidential palace in Muscat",
+      "summary": "Prime Minister Shehbaz Sharif and Oman’s sultan, Haitham bin Tariq, held a delegation-level meeting at the Qasr Al Barakah presidential palace in Muscat on Monday.\nThe premier is on a two-day official",
+      "url": "https://www.dawn.com/news/2052759/pm-shehbaz-omans-sultan-hold-delegation-level-meeting-at-presidential-palace-in-muscat",
+      "published": "2026-12-21T15:36:59+05:00",
+      "source": "Dawn",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Chavalit Yongchaiyudh, former Thai Prime Minister and Army chief, dies at 94",
+      "summary": "Chavalit Yongchaiyudh, born on May 15, 1932, has died aged 94 early on Monday (December 21, 2026)",
+      "url": "https://www.thehindu.com/news/international/chavalit-yongchaiyudh-former-thai-prime-minister-and-army-chief-dies-at-94/article71840377.ece",
+      "published": "2026-12-21T15:13:40+05:30",
+      "source": "The Hindu",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Bodyguards and burner phones: European defence firms step up security over Russia threat",
+      "summary": "Russia has repeatedly rejected accusations of carrying out hybrid attacks in Europe.",
+      "url": "https://www.straitstimes.com/world/europe/bodyguards-and-burner-phones-european-defense-firms-step-up-security-over-russia-threat",
+      "published": "2026-12-21T15:09:08+08:00",
+      "source": "Straits Times",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Bus-truck crash kills 12, injures 31 in UAE: police",
+      "summary": "A bus and a truck crashed in the United Arab Emirates, killing 12 people on Monday, police in the emirate of Sharjah said.\n“The accident killed 12 people and wounded 31 others, 11 of them seriously,” ",
+      "url": "https://www.dawn.com/news/2052791/bus-truck-crash-kills-12-injures-31-in-uae-police",
+      "published": "2026-12-21T14:52:24+05:00",
+      "source": "Dawn",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "French prosecutors say $306 million estimate for Credit Mutuel Arkea cyberheist not final",
+      "summary": "Cyberexperts said while cyberattacks were common, it was unusual for money to be stolen virtually from a bank.",
+      "url": "https://www.straitstimes.com/world/europe/french-prosecutors-say-eu220-million-estimate-for-credit-mutuel-arkea-cyber-heist-not-final",
+      "published": "2026-12-21T14:38:00+08:00",
+      "source": "Straits Times",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "DG ISPR, foreign secretary brief diplomats, defence attachés on Reko Diq attack: state media",
+      "summary": "Inter-Services Public Relations (ISPR) Director General Lieutenant General Ahmed Sharif Chaudhry and Foreign Secretary Asim Iftikhar briefed diplomats and defence attachés on the Reko Diq terrorist at",
+      "url": "https://www.dawn.com/news/2052793/dg-ispr-foreign-secretary-brief-diplomats-defence-attaches-on-reko-diq-attack-state-media",
+      "published": "2026-12-21T14:37:06+05:00",
+      "source": "Dawn",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Nigeria's reform-driven revival faces election test",
+      "summary": "NAIROBI, Dec 21 - Nigeria's sweeping economic reforms have lured foreign investors back into its markets, but January's presidential election is testing their appetite for risk as stubborn inflation, ",
+      "url": "https://www.straitstimes.com/world/nigerias-reform-driven-revival-faces-election-test",
+      "published": "2026-12-21T14:17:32+08:00",
+      "source": "Straits Times",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Thousands left without heating in Russia’s Far East amid freezing temperatures. In one city, a detention center has gone three days without heat in −30°C weather.",
+      "summary": "Blagoveshchensk, where nighttime temperatures have dropped to minus 30 degrees Celsius (-22 degrees Fahrenheit), declared a state of emergency after utility failures struck for three straight days sta",
+      "url": "https://meduza.io/en/news/2026/12/21/thousands-left-without-heating-in-russia-s-far-east-amid-freezing-temperatures-in-one-city-a-detention-center-has-gone-three-days-without-heat-in-30-c-weather",
+      "published": "2026-12-21T14:05:48+03:00",
+      "source": "Meduza",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Zaluzhnyi resigned as Ukraine’s ambassador to the U.K. after ‘pressure intensified’ over his refusal of a ‘joint political project’ with Zelensky, adviser says",
+      "summary": "Valerii Zaluzhnyi resigned as Ukraine’s ambassador to the United Kingdom because of mounting pressure, his adviser, Oksana Torop, told Interfax-Ukraine.",
+      "url": "https://meduza.io/en/news/2026/12/21/zaluzhnyi-resigned-as-ukraine-s-ambassador-to-the-u-k-after-pressure-intensified-over-his-refusal-of-a-joint-political-project-with-zelensky-adviser-says",
+      "published": "2026-12-21T13:59:05+03:00",
+      "source": "Meduza",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Earthquake of magnitude 3.9 strikes Afghanistan",
+      "summary": "",
+      "url": "https://www.thehindu.com/news/international/earthquake-of-magnitude-39-strikes-afghanistan/article71840366.ece",
+      "published": "2026-12-21T13:22:20+05:30",
+      "source": "The Hindu",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Singapore appoints inspector to investigate Megaspeed amid alleged chip diversion to China",
+      "summary": "Megaspeed has been under investigation in Singapore since February 2025 over suspected false declarations involving purchases of computer servers",
+      "url": "https://www.thehindu.com/news/international/singapore-appoints-inspector-to-investigate-megaspeed-amid-alleged-chip-diversion-to-china/article71840250.ece",
+      "published": "2026-12-21T13:22:00+05:30",
+      "source": "The Hindu",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Bangladesh tightens security ahead of ex-PM Hasina's possible return",
+      "summary": "Bangladesh has expanded the policing powers of army officers serving in its border force, as authorities tighten security after deadly clashes involving supporters of ousted prime minister Sheikh Hasi",
+      "url": "https://www.dawn.com/news/2052782/bangladesh-tightens-security-ahead-of-ex-pm-hasinas-possible-return",
+      "published": "2026-12-21T13:02:04+05:00",
+      "source": "Dawn",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "China tells WHO of first MERS cases since 2015, including death",
+      "summary": "The cases — confirmed in Urumqi, the capital of China's arid northwestern Xinjiang region — were the first reported in China since 2015, says WHO",
+      "url": "https://www.thehindu.com/news/international/china-tells-who-of-first-mers-cases-since-2015-including-death/article71840161.ece",
+      "published": "2026-12-21T12:47:35+05:30",
+      "source": "The Hindu",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Event planning company director arrested after fire at Moscow restaurant injures nine, including child",
+      "summary": "Russia’s Investigative Committee said it detained the general director of an events company in connection with a fire at the Butler restaurant on Trekhprudny Lane in Moscow.",
+      "url": "https://meduza.io/en/news/2026/12/21/event-planning-company-director-arrested-after-fire-at-moscow-restaurant-injures-nine-including-child",
+      "published": "2026-12-21T12:43:51+03:00",
+      "source": "Meduza",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Karachi traffic police say roads surrounding Mazar-i-Quaid to remain closed today",
+      "summary": "Roads surrounding Karachi’s Mazar-i-Quaid will remain closed for all traffic for security reasons on Monday due to a ceremony at the site, traffic police said.\nIn an advisory, the traffic police said ",
+      "url": "https://www.dawn.com/news/2052779/karachi-traffic-police-say-roads-surrounding-mazar-i-quaid-to-remain-closed-today",
+      "published": "2026-12-21T12:42:25+05:00",
+      "source": "Dawn",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Ukrainian Armed Forces transition to digital target management",
+      "summary": "The Armed Forces of Ukraine are transitioning to digital target management.",
+      "url": "https://www.ukrinform.net/rubric-ato/4197450-ukrainian-armed-forces-transition-to-digital-target-management.html",
+      "published": "2026-12-21T12:35:00+02:00",
+      "source": "Ukrinform",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "5 killed, 4 injured as van plunges into ravine in Lower Kohistan",
+      "summary": "MANSEHRA: Five people, including women and children, were killed and four others seriously injured when a passenger van plunged into a ravine in the Bankad area of Lower Kohistan on Monday, according ",
+      "url": "https://www.dawn.com/news/2052776/5-killed-4-injured-as-van-plunges-into-ravine-in-lower-kohistan",
+      "published": "2026-12-21T12:20:38+05:00",
+      "source": "Dawn",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Russian-installed Sevastopol governor says train service has resumed across the Crimean Bridge after Ukrainian strike. Russian government denies this.",
+      "summary": "Train traffic across the Crimean Bridge resumed on the morning of December 21, the Southern Suburban Passenger Company said.",
+      "url": "https://meduza.io/en/news/2026/12/21/train-traffic-on-crimean-bridge-resumes-after-being-halted-by-ukrainian-strike",
+      "published": "2026-12-21T12:19:10+03:00",
+      "source": "Meduza",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Serbia to bring in international experts to investigate deadly ammunition plant explosions",
+      "summary": "Serbia’s National Security Council decided to bring in international assistance to investigate the explosions at the Prva Iskra defense plant in Barič, acting President Aleksandar Ćupić said.",
+      "url": "https://meduza.io/en/news/2026/12/21/serbia-to-bring-in-international-experts-to-investigate-deadly-ammunition-plant-explosions",
+      "published": "2026-12-21T12:12:07+03:00",
+      "source": "Meduza",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Zelensky can’t find anyone willing to serve as Ukraine’s ambassador to the U.S. amid strained relations with Washington, FT reports",
+      "summary": "Ukrainian President Volodymyr Zelensky is struggling to appoint a new ambassador to the United States. None of the candidates he has selected has agreed to take the post, sources familiar with the sit",
+      "url": "https://meduza.io/en/news/2026/12/21/zelensky-can-t-find-anyone-willing-to-serve-as-ukraine-s-ambassador-to-the-u-s-amid-strained-relations-with-washington-ft-reports",
+      "published": "2026-12-21T12:01:43+03:00",
+      "source": "Meduza",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Ukraine immediately offers Serbia assistance after explosions at defense plant – Sybiha",
+      "summary": "Ukraine promptly offered Serbia assistance in investigating the explosions at the Prva Iskra facility, one of Europe’s largest TNT manufacturers, and addressing their aftermath.",
+      "url": "https://www.ukrinform.net/rubric-polytics/4197435-ukraine-immediately-offers-serbia-assistance-after-explosions-at-defense-plant-sybiha.html",
+      "published": "2026-12-21T11:54:00+02:00",
+      "source": "Ukrinform",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Agricultural land prices in Ukraine more than double in five years – Opendatabot",
+      "summary": "Since Ukraine’s agricultural land market opened in 2021, the average price per hectare has more than doubled, climbing from UAH 36,400 to UAH 76,900 as of December 2026.",
+      "url": "https://www.ukrinform.net/rubric-economy/4197429-agricultural-land-prices-in-ukraine-more-than-double-in-five-years-opendatabot.html",
+      "published": "2026-12-21T11:38:00+02:00",
+      "source": "Ukrinform",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Pakistan at UNSC: 2 years of diplomacy amid wars and a changing world order",
+      "summary": "UNITED NATIONS: Pakistan ends its eighth term as an elected member of the United Nations Security Council (UNSC) on Dec 31, capping a two-year tenure marked by major wars, diplomatic crises and growin",
+      "url": "https://www.dawn.com/news/2052773/pakistan-at-unsc-2-years-of-diplomacy-amid-wars-and-a-changing-world-order",
+      "published": "2026-12-21T11:36:57+05:00",
+      "source": "Dawn",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Russia’s troops aren’t coming to Zaporizhzhia—its drones and bombs are: at least 43 killed in 10 days",
+      "summary": "Officials tell anxious residents the military sees no preconditions for an offensive on the city, even as hospitals fill with the wounded of the latest strikes.",
+      "url": "https://euromaidanpress.com/2026/12/21/russias-troops-arent-coming-to-zaporizhzhia-its-drones-and-bombs-are-at-least-43-killed-in-10-days/",
+      "published": "2026-12-21T11:22:06+00:00",
+      "source": "Euromaidan Press",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Nigeria: Don't Admit Expelled Mahamid Arabs, Acipa Warns FG",
+      "summary": "[Vanguard] The Arewa Christian and Indigenous Pastors Association (ACIPA) has warned the Federal Government against admitting Mahamid Arabs reportedly expelled by the Niger Republic over alleged invol",
+      "url": "https://allafrica.com/stories/202612210459.html",
+      "published": "2026-12-21T11:15:09+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Sudan: Inflation Rate Stands At 49 Percent in November",
+      "summary": "[SNA] Khartoum -- Inflation rate stood at 49 per cent in November 2026, while inflation in urban areas reached 68.01 per cent, compared with 37.79 per cent in rural areas, according to a statement iss",
+      "url": "https://allafrica.com/stories/202612210456.html",
+      "published": "2026-12-21T11:14:00+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Sudan: Sudan and Egypt Sign MOU On Technical Cooperation in Civil Aviation",
+      "summary": "[SNA] Khartoum, (SUNA) - The Sudanese Civil Aviation Authority and the Egyptian Civil Aviation Authority on Sunday, signed a memorandum of understanding (MoU) on technical cooperation aimed at support",
+      "url": "https://allafrica.com/stories/202612210455.html",
+      "published": "2026-12-21T11:13:27+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Ukrainian FM: Russia and US can only negotiate elections in their own countries",
+      "summary": "Ukraine will hold elections when security conditions allow, with a ceasefire being a key prerequisite, Foreign Minister Andrii Sybiha has said.",
+      "url": "https://www.ukrinform.net/rubric-polytics/4197413-ukrainian-fm-russia-and-us-can-only-negotiate-elections-in-their-own-countries.html",
+      "published": "2026-12-21T11:12:00+02:00",
+      "source": "Ukrinform",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Russia’s new Dan-T missile runs on Chinese parts, Swiss microcontrollers, and US transceivers, Ukraine’s intelligence says",
+      "summary": "A Rostec holding built it as a shorter cousin of the Banderol drone-missile.",
+      "url": "https://euromaidanpress.com/2026/12/21/russias-new-dan-t-missile-runs-on-chinese-parts-swiss-microcontrollers-and-us-transceivers-ukraines-intelligence-says/",
+      "published": "2026-12-21T11:10:55+00:00",
+      "source": "Euromaidan Press",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Nigeria: Seven Wedding Guests Drown in Nasarawa Boat Accident",
+      "summary": "[Daily Trust] Lafia -- Seven people have been confirmed dead following a boat mishap in Agbashi community, Doma Local Government Area of Nasarawa State.",
+      "url": "https://allafrica.com/stories/202612210440.html",
+      "published": "2026-12-21T11:07:27+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Nigeria: Markets and Incessant Fire Outbreaks",
+      "summary": "[This Day] Fire codes and standards should be enforced",
+      "url": "https://allafrica.com/stories/202612210438.html",
+      "published": "2026-12-21T11:06:01+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Hong Kong and Indonesia bypass US dollar with direct yuan-rupiah trade settlement",
+      "summary": "Hong Kong and Indonesia have put a framework in place that allows designated banks to convert and settle the rupiah and the offshore yuan directly, as their two central banks push to widen local-curre",
+      "url": "https://www.scmp.com/business/banking-finance/article/3378870/hong-kong-and-indonesia-bypass-us-dollar-direct-yuan-rupiah-trade-settlement",
+      "published": "2026-12-21T11:00:10+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Taras Kachka reinstated as Ukraine’s trade representative",
+      "summary": "Taras Kachka has once again been granted the powers of Ukraine’s trade representative.",
+      "url": "https://www.ukrinform.net/rubric-economy/4197407-taras-kachka-reinstated-as-ukraines-trade-representative.html",
+      "published": "2026-12-21T11:00:00+02:00",
+      "source": "Ukrinform",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Mystery Chinese jet fuels speculation over vertical-landing stealth fighter",
+      "summary": "Footage of an unidentified military aircraft in flight emerged on Sunday, fuelling online speculation that China could be testing a stealth jet capable of short take-offs and vertical landings, simila",
+      "url": "https://www.scmp.com/news/china/military/article/3378872/mystery-chinese-jet-fuels-speculation-over-vertical-landing-stealth-fighter",
+      "published": "2026-12-21T10:59:45+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Myanmar Regime Still Blocking Chinese Cargos Despite Trade Pledge",
+      "summary": "Traders say restrictions and shipment seizures have continued after Min Aung Hlaing vowed to expand bilateral commerce.",
+      "url": "https://www.irrawaddy.com/business/myanmar-regime-still-blocking-chinese-cargos-despite-trade-pledge.html",
+      "published": "2026-12-21T10:59:05+00:00",
+      "source": "Irrawaddy",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "France's Barrot says enters Gaza briefly, first foreign minister since war",
+      "summary": "France's Barrot says enters Gaza briefly, first foreign minister since war\n\n    \n    \n\n        \n    \n                France's top diplomat Jean-Noel Barrot said he briefly entered Gaza on Monday to de",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/frances-barrot-says-enters-gaza-briefly-first-foreign-minister-war",
+      "published": "2026-12-21T10:58:18+00:00",
+      "source": "Middle East Eye",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Key political coalition, Barisan Nasional, withdraws support for Malaysia’s unity government",
+      "summary": "The Barisan Nasional coalition said they “no longer support the Unity Government and have lost confidence in the Prime Minister.”",
+      "url": "https://www.thehindu.com/news/international/key-political-coalition-says-has-withdrawn-support-for-malaysias-unity-government/article71840013.ece",
+      "published": "2026-12-21T10:56:24+05:30",
+      "source": "The Hindu",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Israel: Eisenkot spoke to Egypt's Sisi on 'dismantling' Hamas capacities",
+      "summary": "Israel: Eisenkot spoke to Egypt's Sisi on 'dismantling' Hamas capacities\n\n    \n    \n\n        \n    \n                Egyptian President Abdel Fattah al-Sisi and Israel's new prime minister, Gadi Eisenko",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-eisenkot-spoke-egypts-sisi-dismantling-hamas-capacities",
+      "published": "2026-12-21T10:56:10+00:00",
+      "source": "Middle East Eye",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Poland Foils Russian-Ordered Arson Plot in Gdansk",
+      "summary": "ABW officers caught two of the men in an ambush before they could carry out the arson attack in Gdansk, Siemoniak said.",
+      "url": "https://www.themoscowtimes.com/2026/12/21/poland-foils-russian-ordered-arson-plot-in-gdansk-a812583",
+      "published": "2026-12-21T10:53:20+00:00",
+      "source": "Moscow Times",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Hafeez questions PSL’s overseas spending, says local players being undervalued",
+      "summary": "Former Pakistan captain Mohammad Hafeez has questioned the Pakistan Super League’s (PSL) direct-signing policy, arguing that franchises are placing greater financial value on overseas players while un",
+      "url": "https://www.dawn.com/news/2052768/hafeez-questions-psls-overseas-spending-says-local-players-being-undervalued",
+      "published": "2026-12-21T10:52:26+05:00",
+      "source": "Dawn",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
+      "summary": "President&#039;s visit with UN force comes as tensions simmer between Lebanese government and Hezbollah.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
+      "published": "2026-12-21T10:51:04+00:00",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Poland foils Russian-directed arson plot targeting tire warehouse for Ukrainian army",
+      "summary": "Poland’s Internal Security Agency (ABW) has thwarted an attempted arson attack on a warehouse in Gdańsk, northern Poland, where tires intended for the Ukrainian military were stored.",
+      "url": "https://www.ukrinform.net/rubric-ato/4197398-poland-foils-russiandirected-arson-plot-targeting-tire-warehouse-for-ukrainian-army.html",
+      "published": "2026-12-21T10:51:00+02:00",
+      "source": "Ukrinform",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "India coal mine disaster puts spotlight on worker safety",
+      "summary": "India has ordered a nationwide audit after a mine explosion killed more than 40 workers, raising questions over whether safety standards are keeping pace with the country’s record coal production.\nThe",
+      "url": "https://www.dawn.com/news/2052769/india-coal-mine-disaster-puts-spotlight-on-worker-safety",
+      "published": "2026-12-21T10:50:38+05:00",
+      "source": "Dawn",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Monday afternoon recap",
+      "summary": "Monday afternoon recap\n\n    \n    \n\n        \n    \n                Hello, Middle East Eye readers,\n\nHere are some of the key developments from across the region over the past few hours:\n\n\n\t\n\tA Filipino ",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/monday-afternoon-recap",
+      "published": "2026-12-21T10:50:26+00:00",
+      "source": "Middle East Eye",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Iranian political refugees at imminent risk as Turkey plans to hand families over to Islamic regime",
+      "summary": "Experts warn that the Zadeh and Mahmoud families will be tortured and executed if returned to Iran, especially given their history of standing up for the rights of the Awazhi Arabs and Israel.",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-918863",
+      "published": "2026-12-21T10:49:29+00:00",
+      "source": "Jerusalem Post",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Nigeria: Local Refineries Import 30.66m Crude in 9 Months",
+      "summary": "[Daily Trust] Port Harcourt -- Despite the boost in oil production in 2026, the indigenous refineries in the country still import over 30.66 million barrels of crude between January and September 2026",
+      "url": "https://allafrica.com/stories/202612210421.html",
+      "published": "2026-12-21T10:46:28+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Israeli Jewish woman donates kidney to four-year-old Palestinian girl in life-saving transplant",
+      "summary": "“The most important thing is that before we are Arabs and Jews, we are human beings,” said the mother of four-year-old Mina, who was born with a genetic disorder that severely damaged her kidneys.",
+      "url": "https://www.jpost.com/health-and-wellness/article-918851",
+      "published": "2026-12-21T10:44:33+00:00",
+      "source": "Jerusalem Post",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+      "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
+      "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T10:43:28+00:00",
+      "source": "BBC",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Huckabee defends West Bank Area C settlement construction, calls for consequences for violence",
+      "summary": "The US ambassador welcomed Liberman’s reinstatement of administrative detention while defending Israel’s right to build communities in Area C amid concerns over potential congressional sanctions.",
+      "url": "https://www.jpost.com/american-politics/article-918854",
+      "published": "2026-12-21T10:43:08+00:00",
+      "source": "Jerusalem Post",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+      "summary": "Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+      "published": "2026-12-21T10:43:05+00:00",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Nigeria: Again, Atiku's Campaign Stalls in Kaduna",
+      "summary": "[Daily Trust] The presidential campaign of the African Democratic Congress (ADC) candidate, Atiku Abubakar, has again been stalled in Kaduna State following a clash of schedules with the planned visit",
+      "url": "https://allafrica.com/stories/202612210399.html",
+      "published": "2026-12-21T10:41:18+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Zaluzhnyi resigns as Ukraine’s Ambassador to UK – Foreign Minister",
+      "summary": "The Ukrainian Foreign Ministry has received Valerii Zaluzhnyi’s resignation letter from his post as Ukraine’s ambassador to the United Kingdom.",
+      "url": "https://www.ukrinform.net/rubric-polytics/4197393-zaluzhnyi-resigns-as-ukraines-ambassador-to-uk-foreign-minister.html",
+      "published": "2026-12-21T10:41:00+02:00",
+      "source": "Ukrinform",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Nigeria: Ibadan Teaching Hospital's N15.7bn Off-Mandate Projects",
+      "summary": "[Daily Trust] The University College Hospital (UCH), Ibadan, Oyo State, is in the eye of the storm after recording 29 transactions totalling N15.7 billion in one day for projects ranging from rural ro",
+      "url": "https://allafrica.com/stories/202612210398.html",
+      "published": "2026-12-21T10:40:52+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Malawi: Chikupira Keeps the Goals Coming in India",
+      "summary": "[Nyasa Times] Malawian women's football star Vanessa Chikupira is making a name for herself in India.",
+      "url": "https://allafrica.com/stories/202612210395.html",
+      "published": "2026-12-21T10:38:50+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Malawi: Stop Debating, Start Organising - Dassu Urges a Civic Coalition Over the President's Absence",
+      "summary": "[Nyasa Times] HardTalk has increasingly proved itself unworthy of being a genuine voice for change. What should be a platform for serious national reflection and civic engagement has become a marketpl",
+      "url": "https://allafrica.com/stories/202612210394.html",
+      "published": "2026-12-21T10:38:04+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Central Africa: From Lake Kivu to Prosperity - Why Rwanda's Next Growth Chapter Will Be Written in Kilowatt-Hours",
+      "summary": "[New Times] As Kigali prepares to host EAPCE'27, Rwanda shows that a small, landlocked country with few resources can turn energy into growth. The condition is that it builds the right energy mix and ",
+      "url": "https://allafrica.com/stories/202612210388.html",
+      "published": "2026-12-21T10:34:08+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Drone strike damages energy facility in Ternopil",
+      "summary": "A Russian drone strike has damaged an energy facility in the western Ukrainian city of Ternopil.",
+      "url": "https://www.ukrinform.net/rubric-ato/4197389-drone-strike-damages-energy-facility-in-ternopil.html",
+      "published": "2026-12-21T10:34:00+02:00",
+      "source": "Ukrinform",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "MK Ram Ben Barak: Haredi draft framework is 'best of the bad alternatives'",
+      "summary": "Addressing the attorney-general's opposition to lifting sanctions against draft evaders, Ben Barak stressed that the government would operate within the confines of the law.",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918861",
+      "published": "2026-12-21T10:33:32+00:00",
+      "source": "Jerusalem Post",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Rwanda: Satellite Data, Strategic Partnerships Drive Rwanda's Space Sector Growth",
+      "summary": "[New Times] Expanded access to satellite data, strategic international partnerships and investments in ground-station infrastructure drove the growth of Rwanda's space sector in 2026, opening new oppo",
+      "url": "https://allafrica.com/stories/202612210387.html",
+      "published": "2026-12-21T10:31:32+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Former welfare minister Meir Cohen appointed as Israel's first-ever ambassador to Morocco",
+      "summary": "Cohen’s appointment comes a week after Morocco announced that the country would be appointing its first ambassador to Israel since the two countries normalized diplomatic relations.",
+      "url": "https://www.jpost.com/israel-news/article-918857",
+      "published": "2026-12-21T10:29:38+00:00",
+      "source": "Jerusalem Post",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Operation Vivaldi enters new season: Ukrainian forces liberate another 100 square kilometers, eliminate over 5,000 Russian troops",
+      "summary": "During the fifth additional phase of Operation Vivaldi: Reprise, units of Ukraine’s Third Army Corps liberated Ivanivka, Novoliubivka, and Bilohorivka and restored Ukrainian control over Myrne.",
+      "url": "https://www.ukrinform.net/rubric-ato/4197385-operation-vivaldi-enters-new-season-ukrainian-forces-liberate-another-100-square-kilometers-eliminate-over-5000-russian-troops.html",
+      "published": "2026-12-21T10:27:00+02:00",
+      "source": "Ukrinform",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Train traffic across Kerch Bridge remains suspended after strike",
+      "summary": "Train services across the Kerch Bridge remained suspended on the morning of December 21, after Ukraine’s Defense Forces struck the bridge’s railway section on December 20.",
+      "url": "https://www.ukrinform.net/rubric-ato/4197383-train-traffic-across-kerch-bridge-remains-suspended-after-strike.html",
+      "published": "2026-12-21T10:20:00+02:00",
+      "source": "Ukrinform",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Multan Sultans coach Tim Paine says reported $15m offer for Travis Head is 'staggering'",
+      "summary": "Multan Sultans coach Tim Paine said a reported $15 million Pakistan Super League offer to Travis Head from his club was “mind blowing and staggering”.\nThe 32-year-old Australian opener Head has been o",
+      "url": "https://www.dawn.com/news/2052762/multan-sultans-coach-tim-paine-says-reported-15m-offer-for-travis-head-is-staggering",
+      "published": "2026-12-21T10:19:43+05:00",
+      "source": "Dawn",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Philippines’ Marcos nominates veteran senator Vicente Sotto for Vice President",
+      "summary": "The Vice President position is ​largely ceremonial in ‌the Philippines, but is traditionally given a Cabinet role when the official is an ally of the President",
+      "url": "https://www.thehindu.com/news/international/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president/article71840078.ece",
+      "published": "2026-12-21T10:18:43+05:30",
+      "source": "The Hindu",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Kenyan aviation workers suspend strike notice until January",
+      "summary": "Aviation workers in Kenya have suspended a previously issued strike notice until January 8, following an agreement to pursue negotiations with management over several labour disputes.",
+      "url": "http://www.africanews.com/2026/12/21/kenyan-aviation-workers-suspend-strike-notice-until-january/",
+      "published": "2026-12-21T10:14:09+00:00",
+      "source": "Africanews",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi",
+      "summary": "Arefeh Azimi, 13, was not wearing the mandatory headscarf when she ran onto the pitch during a football match.",
+      "url": "https://www.aljazeera.com/sports/2026/12/21/iran-pitch-invader-13-hailed-by-womens-rights-activist-narges-mohammadi?traffic_source=rss",
+      "published": "2026-12-21T10:14:05+00:00",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Sisi congratulates Eisenkot on forming gov't, PM calls for Hamas disarmament, Gaza demilitarization",
+      "summary": "Eisenkot emphasized Israel and Egypt's shared interest in demilitarizing Gaza, dismantling Hamas's capabilities, and countering extremist groups across the region.",
+      "url": "https://www.jpost.com/middle-east/article-918855",
+      "published": "2026-12-21T10:12:26+00:00",
+      "source": "Jerusalem Post",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Malawi: Church Leaders Demand Mutharika Speaks to the Nation As Rumours Swirl",
+      "summary": "[Nyasa Times] The CCAP Synod of Livingstonia says the President should address Malawians over fuel, drug and forex shortages, and warns against spreading false claims about his health.",
+      "url": "https://allafrica.com/stories/202612210356.html",
+      "published": "2026-12-21T10:11:46+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Chinese student’s paid elderly companionship service sparks debate over safety, authenticity",
+      "summary": "A 22-year-old Chinese postgraduate student has launched a start-up offering companionship services to seniors who live apart from their children, sparking debate about loneliness among older people an",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378868/chinese-students-paid-elderly-companionship-service-sparks-debate-over-safety-authenticity",
+      "published": "2026-12-21T10:08:45+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Malawi: Ben Phiri's Thyolo Lunch Sends a Message to Every District",
+      "summary": "[Nyasa Times] Local Government Minister Ben Phiri has sent a message from the dining table: Thyolo is moving forward as one.",
+      "url": "https://allafrica.com/stories/202612210349.html",
+      "published": "2026-12-21T10:07:48+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Don't say you weren't warned: Israel is heading toward political violence - opinion",
+      "summary": "Protest is the lifeblood of democracy. We must insist on protecting it even when it makes us uncomfortable or contradicts our views. However, what we witnessed in Tel Aviv was rioting.",
+      "url": "https://www.jpost.com/opinion/article-918853",
+      "published": "2026-12-21T10:05:34+00:00",
+      "source": "Jerusalem Post",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Drone attacks target chemical plant and missile arsenal in Russia",
+      "summary": "Drones targeted an industrial zone in the Russian city of Nevinnomyssk, Stavropol Krai region, where the Nevinnomyssky Azot chemical plant is located, as well as a missile arsenal near the city of Moz",
+      "url": "https://www.ukrinform.net/rubric-ato/4197376-drone-attacks-target-chemical-plant-and-missile-arsenal-in-russia.html",
+      "published": "2026-12-21T10:05:00+02:00",
+      "source": "Ukrinform",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Verbal slip or signal to Xi? Trump’s ‘made in China’ chips remark unsettles Taipei",
+      "summary": "US President Donald Trump’s description of Taiwan-made chips as “made in China” has sent shock waves through the island, raising questions over whether it was a slip of the tongue or a conciliatory si",
+      "url": "https://www.scmp.com/news/china/politics/article/3378860/verbal-slip-or-signal-xi-trumps-made-china-chips-remark-unsettles-taipei",
+      "published": "2026-12-21T10:00:08+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "In Middle East, a year of strategic alliances, conflicts and drones: 2026 in review",
+      "summary": "Despite the fighting, the Middle East also saw two strategic alliances formed: the Mecca Pact and the Badr memorandum.",
+      "url": "https://breakingdefense.com/2026/12/a-year-of-strategic-alliances-conflicts-and-drones-2026-in-review/",
+      "published": "2026-12-21T10:00:00+00:00",
+      "source": "Breaking Defense",
+      "region": "Global",
+      "region_key": "all"
+    },
+    {
+      "title": "Israel Police weighs banning masked protesters following violent right-wing Tel Aviv riots",
+      "summary": "Footage from Friday night's riots on Tel Aviv's Ayalon Highway showed a group of masked protesters, most of them minors, throwing stones at a police vehicle and smashing its windows.",
+      "url": "https://www.jpost.com/israel-news/crime-in-israel/article-918852",
+      "published": "2026-12-21T09:59:04+00:00",
+      "source": "Jerusalem Post",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Mozambique: Parliamentary Groups Expect Chapo to Address Key National Challenges",
+      "summary": "[AIM] Maputo -- Mozambique's four parliamentary groups expect Mozambican President Daniel Chapo to address the country's main political, economic and social challenges when he presents his second Stat",
+      "url": "https://allafrica.com/stories/202612210343.html",
+      "published": "2026-12-21T09:56:14+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Bangladesh unrest: Army officers serving with paramilitary BGB granted sweeping magistracy powers",
+      "summary": "Commissioned army officers of captain rank and above serving on deputation with the Border Guard Bangladesh (BGB) would be able to exercise these powers, says order issued by the Ministry of Public Ad",
+      "url": "https://www.thehindu.com/news/international/bangladesh-unrest-army-officers-serving-with-paramilitary-bgb-granted-sweeping-magistracy-powers/article71840034.ece",
+      "published": "2026-12-21T09:54:56+05:30",
+      "source": "The Hindu",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Lebanon arrests ex-army chief, three senior officials over 2020 Beirut port blast",
+      "summary": "Four senior officials, including former army chief General Jean Kahwaji, were arrested on Monday by Lebanese authorities over the deadly 2020 Beirut port explosion. Nobody has yet been punished over t",
+      "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
+      "published": "2026-12-21T09:50:55+00:00",
+      "source": "France 24",
+      "region": "Global",
+      "region_key": "all"
+    },
+    {
+      "title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+      "summary": "US Senators approved a bill on Sunday which would further tighten the export of advanced artificial intelligence chips. The measure is aimed at stopping these chips from ending up in Chinese companies",
+      "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
+      "published": "2026-12-21T09:50:19+00:00",
+      "source": "France 24",
+      "region": "Global",
+      "region_key": "all"
+    },
+    {
+      "title": "A tale of two Kaplans: Inside Israel's new right-wing protest movement - interview",
+      "summary": "Three years after the judicial reform protests, Israel's Right has taken to the same streets, adopting its opponents' tactics while claiming to abide by different moral standards.",
+      "url": "https://www.jpost.com/israel-news/article-918850",
+      "published": "2026-12-21T09:49:27+00:00",
+      "source": "Jerusalem Post",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
+      "summary": "Iranian media have called it an assassination but authorities have yet to confirm the identity of the victims.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
+      "published": "2026-12-21T09:47:43+00:00",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Overseas Pakistani looted by ‘men in police uniform’ in Karachi",
+      "summary": "KARACHI: An overseas Pakistani was looted by three armed robbers wearing “police-like uniforms” in Liaquatabad, it emerged on Sunday.\nPolice said Syed Murtaza Husain Tirmizi had arrived at Jinnah Inte",
+      "url": "https://www.dawn.com/news/2052610/overseas-pakistani-looted-by-men-in-police-uniform-in-karachi",
+      "published": "2026-12-21T09:47:01+05:00",
+      "source": "Dawn",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "CORPORATE WINDOW: Measuring the returns on public money",
+      "summary": "Pakistan keeps careful account of what it spends on its people, and far too little of what that spending achieves. This year the centre and provinces budgeted trillions of rupees for health and educat",
+      "url": "https://www.dawn.com/news/2052740/corporate-window-measuring-the-returns-on-public-money",
+      "published": "2026-12-21T09:45:08+05:00",
+      "source": "Dawn",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Some European spy agencies begin hiding Ukraine’s planned strikes on Russia from Washington. They fear the US could tip off Moscow",
+      "summary": "The distrust grew after Trump's envoy Jared Kushner suggested to Putin that Washington and Moscow reconsider Europe's security architecture, The Wall Street Journal reports.",
+      "url": "https://euromaidanpress.com/2026/12/21/some-european-spy-agencies-begin-hiding-ukraines-planned-strikes-on-russia-from-washington-they-fear-the-us-could-tip-off-moscow/",
+      "published": "2026-12-21T09:42:54+00:00",
+      "source": "Euromaidan Press",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "IMF pushes govt for sweeping tax reforms",
+      "summary": "• Fund calls for end to tax exemptions on solar panels, fertiliser • Seeks uniform GST regime across Centre and provinces • Urges equal income tax rates for salaried, non-salaried individuals • Tajir ",
+      "url": "https://www.dawn.com/news/2052711/imf-pushes-govt-for-sweeping-tax-reforms",
+      "published": "2026-12-21T09:40:56+05:00",
+      "source": "Dawn",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Nevinnomyssk faces its third drone raid in 25 days—and a Russian ammunition arsenal 750 km from the front draws drones too",
+      "summary": "Residents of Mozdok reported explosions and air defense fire from the depot's grounds, while the republic's leadership insisted nothing on the ground was damaged.",
+      "url": "https://euromaidanpress.com/2026/12/21/nevinnomyssk-faces-its-third-drone-raid-in-25-days-and-a-russian-ammunition-arsenal-750-km-from-the-front-draws-drones-too/",
+      "published": "2026-12-21T09:40:53+00:00",
+      "source": "Euromaidan Press",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Ukrainian Cabinet minister announces move to join military ranks",
+      "summary": "Veterans Affairs Minister Vitalii Kim has announced that he intends to join the Armed Forces of Ukraine.",
+      "url": "https://www.ukrinform.net/rubric-ato/4197365-ukrainian-cabinet-minister-announces-move-to-join-military-ranks.html",
+      "published": "2026-12-21T09:32:00+02:00",
+      "source": "Ukrinform",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T09:28:34+00:00",
+      "source": "BBC",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Ukraine strikes Crimea bridge again",
+      "summary": "Train services on the symbolic bridge linking annexed Crimea to Russia remain suspended, a day after what Moscow describes as a Ukrainian attack, amid preparations for a possible Christmas ceasefire b",
+      "url": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again",
+      "published": "2026-12-21T09:26:57+00:00",
+      "source": "France 24",
+      "region": "Global",
+      "region_key": "all"
+    },
+    {
+      "title": "French school pupils volunteering on Israeli military bases, investigation finds",
+      "summary": "A new investigation by French investigative website DISCLOSE has revealed that more than 150 pupils from private Jewish schools under contract with the French Education Ministry have volunteered on Is",
+      "url": "https://www.france24.com/en/french-school-pupils-volunteering-on-israeli-military-bases-investigation-finds",
+      "published": "2026-12-21T09:23:40+00:00",
+      "source": "France 24",
+      "region": "Global",
+      "region_key": "all"
+    },
+    {
+      "title": "Eisenkot vows no ‘surrender’ after violent anti-govt protests",
+      "summary": "JERUSALEM: Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would “not surrender” after protests against his government the night before descended into chaotic violence. Israeli authorities sai",
+      "url": "https://www.dawn.com/news/2052693/eisenkot-vows-no-surrender-after-violent-anti-govt-protests",
+      "published": "2026-12-21T09:23:20+05:00",
+      "source": "Dawn",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Emmanuel Macron to visit soldiers in Lebanon",
+      "summary": "French President Emmanuel Macron is due to arrive in Lebanon to visit French peacekeepers, around 700 of whom are serving with the UN peacekeeping force. His visit comes after a weekend in which Hezbo",
+      "url": "https://www.france24.com/en/emmanuel-macron-to-visit-soldiers-in-lebanon",
+      "published": "2026-12-21T09:21:16+00:00",
+      "source": "France 24",
+      "region": "Global",
+      "region_key": "all"
+    },
+    {
+      "title": "Drones Target Stavropol and North Ossetia as Moscow Acknowledges Ballistic Missile Threat",
+      "summary": "A representative of the Russian Aerospace Forces said that their air defense systems had repelled a repurposed Soviet-era S-200 missile.",
+      "url": "https://www.themoscowtimes.com/2026/12/21/drones-target-stavropol-and-north-ossetia-as-moscow-acknowledges-ballistic-a812580",
+      "published": "2026-12-21T09:16:42+00:00",
+      "source": "Moscow Times",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Unauthorised peace bodies in KP cost 36 more cops their jobs",
+      "summary": "PESHAWAR: The Khyber Pakhtunkhwa police department has dismissed another 36 personnel from service, raising the total number of sacked officers to 49. Of those dismissed, 27 have been added to the Fou",
+      "url": "https://www.dawn.com/news/2052700/unauthorised-peace-bodies-in-kp-cost-36-more-cops-their-jobs",
+      "published": "2026-12-21T09:09:32+05:00",
+      "source": "Dawn",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Barrot pledges renewed ties with Israel, increased pressure on Iran in meeting with Lapid",
+      "summary": "French Foreign Minister Jean-Noël Barrot signaled conditional sanctions relief for Israel, while Paris and Jerusalem agreed to establish a joint task force to address the Iranian threat.",
+      "url": "https://www.jpost.com/israel-news/article-918844",
+      "published": "2026-12-21T09:07:41+00:00",
+      "source": "Jerusalem Post",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Hundreds of Punjab women missing as Jan deadline looms",
+      "summary": "• Judicial scrutiny punctures modern policing image• Punjab police penalise juniors while 315 women stay untraced•Police say experienced female officers included in dedicated investigation teams\nLAHOR",
+      "url": "https://www.dawn.com/news/2052703/hundreds-of-punjab-women-missing-as-jan-deadline-looms",
+      "published": "2026-12-21T09:05:47+05:00",
+      "source": "Dawn",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "War update: 89 clashes on front line over past day, fiercest fighting in Pokrovsk sector",
+      "summary": "A total of 89 combat engagements between Ukraine’s Defense Forces and Russian invaders were recorded along the front line on December 20.",
+      "url": "https://www.ukrinform.net/rubric-ato/4197355-war-update-89-clashes-on-front-line-over-past-day-fiercest-fighting-in-pokrovsk-sector.html",
+      "published": "2026-12-21T09:05:00+02:00",
+      "source": "Ukrinform",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+      "summary": "Dec 21 - A bulk carrier and a tanker were struck by unknown projectiles in separate incidents in the Strait of Hormuz, causing fires on board both vessels, the United Kingdom Maritime Trade Operations",
+      "url": "https://www.straitstimes.com/world/middle-east/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says",
+      "published": "2026-12-21T09:03:51+08:00",
+      "source": "Straits Times",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Gaza at a crossroads: Can Palestinians move beyond survival?",
+      "summary": "Gaza looks to 2027 as people suffer in the winter rain without shelter, while Israel&#039;s new leaders offer little hope.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival?traffic_source=rss",
+      "published": "2026-12-21T09:02:05+00:00",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Libyan students return to class after teachers' strike ends",
+      "summary": "Libyan students returned to classrooms on Sunday after the end of a monthslong teachers' strike across the country.",
+      "url": "http://www.africanews.com/2026/12/21/libyan-students-return-to-class-after-teachers-strike-ends/",
+      "published": "2026-12-21T09:01:45+00:00",
+      "source": "Africanews",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Chinese mountain resort lures the world’s top scientists with free holidays",
+      "summary": "Authorities in China’s southwestern border region are trying to attract top scientists to enjoy an expenses-paid dream holiday in the golden climate of the tourism city of Tengchong, with its primeval",
+      "url": "https://www.scmp.com/news/china/science/article/3378841/chinese-mountain-resort-lures-worlds-top-scientists-free-holidays",
+      "published": "2026-12-21T09:00:11+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Most-read Daily Pulse briefings of 2026",
+      "summary": "SCMP Plus is looking back at the year’s highlights, starting with the 10 most-read editions of the Daily Pulse, our five-times-a-week briefing about the key China-related issue of the day.\n#10 Xi-Trum",
+      "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3376741/most-read-daily-pulse-briefings-2026",
+      "published": "2026-12-21T09:00:07+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?",
+      "summary": "Militaries have always had to piece together a picture of the battlefield from scattered sources. Drone swarms, hypersonic missiles, and a contested electromagnetic spectrum have made that much harder",
+      "url": "https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together/",
+      "published": "2026-12-21T09:00:07+00:00",
+      "source": "War on the Rocks",
+      "region": "Global",
+      "region_key": "all"
+    },
+    {
+      "title": "GameChangers 2026: Radical Change in Crimefighting in the Americas",
+      "summary": "Washington began 2026 with an extraordinary operation to remove a top criminal from the stage in Venezuela, then spent the rest of the year rewriting the US playbook on how to fight transnational orga",
+      "url": "https://insightcrime.org/news/gamechangers-2026-year-review/",
+      "published": "2026-12-21T09:00:00+00:00",
+      "source": "InSight Crime",
+      "region": "Americas",
+      "region_key": "americas"
+    },
+    {
+      "title": "Why the Ecobank board crisis is worrying investors",
+      "summary": "Three directors on their way out, a cancelled general meeting and a chairman facing conflict-of-interest suspicions, which he denies: the pan-African group is posting solid results, but its governance",
+      "url": "https://www.theafricareport.com/440242/why-the-ecobank-board-crisis-is-worrying-investors/",
+      "published": "2026-12-21T08:57:42+00:00",
+      "source": "The Africa Report",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "French FM enters Gaza Strip, first non-Israeli minister to do so since Oct. 7",
+      "summary": "Barrot called for permanent access to Gaza for humanitarian aid, journalists, and diplomats following his visit to the Gaza Strip.",
+      "url": "https://www.jpost.com/israel-news/article-918843",
+      "published": "2026-12-21T08:57:05+00:00",
+      "source": "Jerusalem Post",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Three arrested, including two minors, after right-wing protest outside Golan’s home",
+      "summary": "Dozens of protesters gathered outside Golan’s home, chanting  “No forming a government with terrorists” and calling Golan a “German fascist,” reports said.",
+      "url": "https://www.jpost.com/israel-news/crime-in-israel/article-918842",
+      "published": "2026-12-21T08:55:25+00:00",
+      "source": "Jerusalem Post",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "🔴 Live: France's Barrot enters Gaza briefly in a first for a foreign minister since war",
+      "summary": "",
+      "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
+      "published": "2026-12-21T08:49:30+00:00",
+      "source": "France 24",
+      "region": "Global",
+      "region_key": "all"
+    },
+    {
+      "title": "Russian strike hits energy facility in Chernihiv region",
+      "summary": "The Russian army attacked an electricity supply facility in the Chernihiv region, leaving approximately 124,000 consumers without electricity.",
+      "url": "https://www.ukrinform.net/rubric-ato/4197351-russian-strike-hits-energy-facility-in-chernihiv-region.html",
+      "published": "2026-12-21T08:49:00+02:00",
+      "source": "Ukrinform",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Australia’s world-first MDMA therapy opens ‘way forward’ after trauma",
+      "summary": "Former policeman Mark Turner struggled with trauma accumulated over years of horrors seen on the job, but was finally able to find relief thanks to Australia’s world-first legal MDMA-assisted therapy.",
+      "url": "https://www.scmp.com/news/asia/australasia/article/3378848/australias-world-first-mdma-therapy-opens-way-forward-after-trauma",
+      "published": "2026-12-21T08:45:39+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Two more ships attacked in Hormuz as Iran remains defiant",
+      "summary": "Foreign Minister Abbas Araghchi says Iran won&#039;t &#039;kneel before the enemy&#039; despite US pressure.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+      "published": "2026-12-21T08:37:50+00:00",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Russian drone debris damages homes and cars in Poltava region",
+      "summary": "A Russian drone crashed in the Poltava district, damaging residential buildings and an outbuilding.",
+      "url": "https://www.ukrinform.net/rubric-ato/4197346-russian-drone-debris-damages-homes-and-cars-in-poltava-region.html",
+      "published": "2026-12-21T08:33:00+02:00",
+      "source": "Ukrinform",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "An Assessment of the U.S. Army’s New Warfighting Blueprint",
+      "summary": "When I was a boot second lieutenant in a U.S. Army tank battalion in Germany in 1987, I remember reading the Army&#8217;s warfighting manual, FM 100-5, Operations, which came to be known as AirLand Ba",
+      "url": "https://warontherocks.com/an-assessment-of-the-u-s-armys-new-warfighting-blueprint/",
+      "published": "2026-12-21T08:30:36+00:00",
+      "source": "War on the Rocks",
+      "region": "Global",
+      "region_key": "all"
+    },
+    {
+      "title": "Real test for Europe is to manage its China dependency, not eliminate it",
+      "summary": "Three European parliamentary committees have backed proposals requiring locally manufactured electrical vehicles (EVs) to meet indigenous content requirements before qualifying for market access and i",
+      "url": "https://www.scmp.com/opinion/world-opinion/article/3378658/real-test-europe-manage-its-china-dependency-not-eliminate-it",
+      "published": "2026-12-21T08:30:05+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Probe into Beirut blast arrests former military officials",
+      "summary": "Judge leading highly sensitive probe into 2020 port explosion orders four former senior military officials be detained.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
+      "published": "2026-12-21T08:28:59+00:00",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+      "summary": "A ship burst into flames in Yemen after reported Saudi-led coalition strikes targeting the Houthis.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
+      "published": "2026-12-21T08:24:17+00:00",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
     {
       "title": "21 Indian seafarers safe after drone attack on tanker off Iraq",
       "summary": "Shipping Ministry said it is in regular contact with the ship management company and the concerned authorities to ensure the ongoing security and well-being of the seafarers",
@@ -13,6 +1192,87 @@
       "source": "The Hindu",
       "region": "Asia",
       "region_key": "asia"
+    },
+    {
+      "title": "Israeli forces resume air strikes, tank shelling in Gaza",
+      "summary": "GAZA CITY: Israeli air strikes, tank shelling and gunfire killed at least 11 Pales­tinians in Gaza over the weekend, as a senior Hamas official accused Israel’s new Prime Minister Gadi Eisenkot of dis",
+      "url": "https://www.dawn.com/news/2052685/israeli-forces-resume-air-strikes-tank-shelling-in-gaza",
+      "published": "2026-12-21T08:15:51+05:00",
+      "source": "Dawn",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Air defenses down 101 drones launched by Russia against Ukraine since Sunday evening",
+      "summary": "Ukraine’s air defense forces neutralized 101 drones, including 88 jet-powered ones, launched by Russian forces against Ukraine since the evening of December 20.",
+      "url": "https://www.ukrinform.net/rubric-ato/4197344-air-defenses-down-101-drones-launched-by-russia-against-ukraine-since-sunday-evening.html",
+      "published": "2026-12-21T08:12:00+02:00",
+      "source": "Ukrinform",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Burundi: Burundi Denies Rebel Allegations of Drone Attacks in Eastern DR Congo",
+      "summary": "[allAfrica] Burundi's army has rejected allegations that drones belonging to the Democratic Republic of Congo's military were operating from its main international airport in Bujumbura to carry out st",
+      "url": "https://allafrica.com/stories/202612210239.html",
+      "published": "2026-12-21T08:11:37+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Djibouti-Linked Firms Helped Move Weapon Parts to Yemen's Houthis Near U.S. Base",
+      "summary": "A Bloomberg investigation has found that companies linked to Djibouti's ruling family helped move detonators and other weapon parts to Yemen's Houthis, operating close to the main U.S. military base i",
+      "url": "https://www.garoweonline.com/en/world/africa/djibouti-linked-firms-helped-move-weapon-parts-to-yemens-houthis-near-us-base",
+      "published": "2026-12-21T08:10:40+00:00",
+      "source": "Garowe Online",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Iran’s security establishment is taking over rationing and losing cover",
+      "summary": "Taking charge of rationing under the US blockade could further shrink the Islamic Republic’s support base.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
+      "published": "2026-12-21T08:03:43+00:00",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Explosive manufacturing compound, bulletproof vehicle, weapons seized in northern Israel raids",
+      "summary": "At the explosives manufacturing plant, located in Arraba, police found two devices containing a large quantity of explosives.",
+      "url": "https://www.jpost.com/israel-news/crime-in-israel/article-918839",
+      "published": "2026-12-21T08:01:17+00:00",
+      "source": "Jerusalem Post",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "What a viral protest over Papua postings reveals about Indonesia’s military",
+      "summary": "A viral video showing dozens of Indonesian soldiers protesting against their postings to Papua has highlighted the challenge of uprooting older servicemen and their families, observers say, amid Presi",
+      "url": "https://www.scmp.com/week-asia/politics/article/3378830/what-viral-protest-over-papua-postings-reveals-about-indonesias-military",
+      "published": "2026-12-21T08:00:11+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "China confirms three MERS cases to WHO",
+      "summary": "China’s National Disease Control and Prevention Administration notifies the UN agency of three confirmed cases.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
+      "published": "2026-12-21T07:58:16+00:00",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "How Israel turned Jordan’s water scarcity into political dependency",
+      "summary": "Decades of water appropriation and unequal agreements have compounded Jordan’s natural water scarcity.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
+      "published": "2026-12-21T07:58:14+00:00",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "region_key": "middle-east"
     },
     {
       "title": "Iran is using billions in gold to elude Trump’s ‘stranglehold’",
@@ -24,6 +1284,69 @@
       "region_key": "asia"
     },
     {
+      "title": "Growers, millers reject Punjab cane price",
+      "summary": "LAHORE: The sugar industry and farmers’ representatives have rejected the Punjab government’s notified sugarcane support price of Rs425 per 40 kilograms (maund), with mill owners calling the rate fina",
+      "url": "https://www.dawn.com/news/2052708/growers-millers-reject-punjab-cane-price",
+      "published": "2026-12-21T07:46:59+05:00",
+      "source": "Dawn",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Russia’s war casualty toll in Ukraine up by 1,950 over past day",
+      "summary": "Russian forces have suffered total combat losses of approximately 1,698,574 personnel in Ukraine since the start of the full-scale invasion on February 24, 2022, including 1,950 over the past day.",
+      "url": "https://www.ukrinform.net/rubric-ato/4197338-russias-war-casualty-toll-in-ukraine-up-by-1950-over-past-day.html",
+      "published": "2026-12-21T07:42:00+02:00",
+      "source": "Ukrinform",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Jordan executes nine convicted of terrorism offences",
+      "summary": "Jordan on Sunday hanged nine people charged with terrorism offences, including three found responsible for an attack in October on a Greek Orthodox church that killed 10 people and wounded 25 others. ",
+      "url": "https://www.france24.com/en/middle-east/20261221-jordan-executes-nine-convicted-of-terrorism-offences",
+      "published": "2026-12-21T07:41:45+00:00",
+      "source": "France 24",
+      "region": "Global",
+      "region_key": "all"
+    },
+    {
+      "title": "Brent Crude Climbs Above $90 as Red Sea and Gulf Tanker Attacks Widen",
+      "summary": "Global oil benchmarks pushed higher on Monday as Iranian strikes targeted ship-to-ship crude transfers and Houthi forces hit a pier at Saudi Arabia's Red Sea port of Jazan, testing major banks' foreca",
+      "url": "https://www.garoweonline.com/en/business/markets/brent-crude-climbs-above-90-as-red-sea-and-gulf-tanker-attacks-widen",
+      "published": "2026-12-21T07:39:44+00:00",
+      "source": "Garowe Online",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "France reopens its consulate in Libya's Benghazi after 42 years",
+      "summary": "France reopened on Sunday its consulate general in Libya's Benghazi, home to the eastern administration backed by military commander Khalifa Haftar, after it was closed for four decades.",
+      "url": "http://www.africanews.com/2026/12/21/france-reopens-its-consulate-in-libyas-benghazi-after-42-years/",
+      "published": "2026-12-21T07:36:24+00:00",
+      "source": "Africanews",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Congo-Kinshasa: 'We Need Peace to Stop Ebola' - WHO Chief Warns of Violence in DR Congo",
+      "summary": "[UN News] Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) ",
+      "url": "https://allafrica.com/stories/202612210204.html",
+      "published": "2026-12-21T07:22:53+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Mogadishu Reviews Security Strategy Amid Lower Shabelle Concerns",
+      "summary": "Security officials of Somalia's extra-constitutional government have spent the past three days discussing a revised security strategy for Mogadishu amid growing concerns over developments in South Wes",
+      "url": "https://www.garoweonline.com/en/news/somalia/mogadishu-reviews-security-strategy-amid-lower-shabelle-concerns",
+      "published": "2026-12-21T07:17:52+00:00",
+      "source": "Garowe Online",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
       "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
       "summary": "The master of ‌a ⁠bulk carrier in ⁠the Strait of Hormuz reported being struck by an unknown projectile ​on the ‌starboard quarter, which started a fire, says United Kingdom Maritime Trade Operations",
       "url": "https://www.thehindu.com/news/international/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says/article71839955.ece",
@@ -33,6 +1356,213 @@
       "region_key": "asia"
     },
     {
+      "title": "How a new wave of young private collectors is setting up art spaces in Hong Kong",
+      "summary": "Over the past year, a new wave of private collectors with roots across Greater China and the Chinese diaspora has opened exhibition spaces in Hong Kong. Rather than treating these venues as vanity pro",
+      "url": "https://www.scmp.com/lifestyle/arts/article/3378607/how-new-wave-young-private-collectors-setting-art-spaces-hong-kong",
+      "published": "2026-12-21T07:15:06+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Singapore widens Megaspeed probe as minister flags damage to business reputation",
+      "summary": "Singapore has launched a fresh investigation into Megaspeed, a major customer of US chipmaker Nvidia, after a surge in the cloud computing company’s revenue and assets raised questions about the scale",
+      "url": "https://www.scmp.com/week-asia/economics/article/3378834/us-chip-row-damaged-singapores-reputation-minister-says",
+      "published": "2026-12-21T07:10:17+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Mainland Chinese applicants cry foul over HKU’s ‘last minute’ online admission test",
+      "summary": "Hong Kong’s oldest university has rolled out a “last-minute” online admission test exclusively for mainland Chinese applicants, drawing complaints from candidates across the border who say the move is",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3378832/mainland-applicants-cry-foul-over-hkus-last-minute-online-admission-test",
+      "published": "2026-12-21T07:04:02+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "U.S. Says Somali Identity Documents Can't Be Fully Trusted",
+      "summary": "A U.S. State Department spokesperson has said Somalia's extra-constitutional government cannot issue identity documents that Washington can fully trust, raising concerns about verifying the identities",
+      "url": "https://www.garoweonline.com/en/news/somalia/us-says-somali-identity-documents-cant-be-fully-trusted",
+      "published": "2026-12-21T07:00:53+00:00",
+      "source": "Garowe Online",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Atiku and Obi: Can Nigeria’s opposition stop Tinubu’s second term?",
+      "summary": "Nigeria’s president is unpopular, but his rivals are split and his machine is bigger than ever. As in 2023, the opposition’s arithmetic may prove its undoing.",
+      "url": "https://www.theafricareport.com/439626/atiku-and-obi-can-nigerias-opposition-stop-tinubus-second-term/",
+      "published": "2026-12-21T07:00:00+00:00",
+      "source": "The Africa Report",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Russia is not invincible, Ukraine must be supported with all available means – future Bundeswehr chief",
+      "summary": "Despite expanding its military and developing its defense industry, Russia has strategic weaknesses, particularly its dependence on external supplies and heavy personnel losses.",
+      "url": "https://www.ukrinform.net/rubric-ato/4197334-russia-is-not-invincible-ukraine-must-be-supported-with-all-available-means-future-bundeswehr-chief.html",
+      "published": "2026-12-21T06:50:00+02:00",
+      "source": "Ukrinform",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Malaysia’s PM under pressure after coalition partner quits",
+      "summary": "Malaysia’s Barisan Nasional coalition says it’s withdrawing all its ministers from the government of PM Anwar Ibrahim.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
+      "published": "2026-12-21T06:39:41+00:00",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "FM Sybiha welcomes Germany’s ratification of Convention establishing International Claims Commission for Ukraine",
+      "summary": "Germany has ratified the Convention establishing the International Claims Commission for Ukraine, with only 10 more ratifications needed for the Commission to become operational.",
+      "url": "https://www.ukrinform.net/rubric-polytics/4197333-fm-sybiha-welcomes-germanys-ratification-of-convention-establishing-international-claims-commission-for-ukraine.html",
+      "published": "2026-12-21T06:25:00+02:00",
+      "source": "Ukrinform",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "From Iran to Saudi Arabia: Which issues will shape Eisenkot's first meeting with Trump? - explainer",
+      "summary": "The Prime Minister's Office announced that a separate briefing will be held after the meeting. It is expected to be Eisenkot's first briefing for reporters accompanying his visit.",
+      "url": "https://www.jpost.com/israel-news/article-918834",
+      "published": "2026-12-21T06:20:33+00:00",
+      "source": "Jerusalem Post",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
+      "summary": "For decades, Christmas orders provided a crucial source of income for the disputed region&#039;s artisans.",
+      "url": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
+      "published": "2026-12-21T06:15:49+00:00",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "'Here, you live in the moment': Oleh, wounded soldier, on raving in Kyiv",
+      "summary": "Oleh, 28, serves as an officer in a combat brigade in Pavlograd, less than 90 kilometers from the front line with Russia. Seriously wounded in the leg by drone shrapnel and a mortar shell, he regained",
+      "url": "https://www.france24.com/en/europe/20261221-here-you-live-in-the-moment-oleh-wounded-soldier-on-raving-in-kyiv",
+      "published": "2026-12-21T06:11:38+00:00",
+      "source": "France 24",
+      "region": "Global",
+      "region_key": "all"
+    },
+    {
+      "title": "Frankie Valli, Four Seasons crooner with a famous falsetto, dead at 92",
+      "summary": "Frankie Valli, the lead singer of The Four Seasons whose soaring falsetto serenaded music lovers in the 1960s with enduring hits including \"Sherry\", died Sunday at age 92. His death was announced in a",
+      "url": "https://www.france24.com/en/culture/20261221-frankie-valli-four-seasons-crooner-with-a-famous-falsetto-dead-at-92",
+      "published": "2026-12-21T06:07:33+00:00",
+      "source": "France 24",
+      "region": "Global",
+      "region_key": "all"
+    },
+    {
+      "title": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
+      "summary": "Viral tests of OpenAI’s GPT-6.3 Astra raise surveillance, cybersecurity and privacy concerns.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
+      "published": "2026-12-21T06:05:33+00:00",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "South Korea weathers Trump’s troop pull-out threat – for now",
+      "summary": "Two days before Lee Jae Myung met Donald Trump in Florida last week, South Korean chipmaking giant Samsung Electronics announced plans to invest up to US$96 billion into US semiconductor manufacturing",
+      "url": "https://www.scmp.com/week-asia/politics/article/3378820/south-korea-weathers-trumps-troop-pullout-threat-now",
+      "published": "2026-12-21T06:04:14+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Ebola treatment centres in DR Congo face increasing violence, workers warn",
+      "summary": "In the Democratic Republic of Congo, attacks on Ebola treatment centres and health care workers battling the current outbreak are becoming increasingly violent.",
+      "url": "http://www.africanews.com/2026/12/21/ebola-treatment-centres-in-dr-congo-face-increasing-violence-workers-warn/",
+      "published": "2026-12-21T06:00:48+00:00",
+      "source": "Africanews",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
+      "summary": "Chinese AI developers are increasingly tailoring their models and software to squeeze maximum performance out of home-grown chips, deepening their adaptation to local hardware as the US tightens expor",
+      "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+      "published": "2026-12-21T06:00:10+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Sudan: Arbitrary Detentions of Civilians in Nuba Mountains",
+      "summary": "[HRW] Nairobi -- Confirm Whereabouts of All Ethnic Otoro Unlawfully Detained by SPLM-N",
+      "url": "https://allafrica.com/stories/202612210162.html",
+      "published": "2026-12-21T05:53:10+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Nvidia could reap higher profits renting AI chips, but full cloud pivot unlikely: Bernstein",
+      "summary": "Nvidia could generate substantially higher profits by renting out its artificial intelligence chips rather than selling them outright, according to a Bernstein research note, after CEO Jensen Huang si",
+      "url": "https://www.scmp.com/tech/big-tech/article/3378818/nvidia-could-reap-higher-profits-renting-ai-chips-full-cloud-pivot-unlikely-bernstein",
+      "published": "2026-12-21T05:47:46+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Hong Kong police on the hunt for 4 men suspected of attacking couple with knives",
+      "summary": "Hong Kong police are searching for four men suspected of attacking a couple with knives in Yuen Long in the early hours of Monday.\nPolice said the couple were waiting for a friend in their car outside",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378816/hong-kong-police-hunt-4-men-suspected-attacking-couple-knives",
+      "published": "2026-12-21T05:36:10+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+      "summary": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T05:29:11+00:00",
+      "source": "BBC",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Bundeswehr incorporates Ukraine's combat experience into new Army doctrine",
+      "summary": "The German Army has incorporated lessons from Russia's war against Ukraine into its new operational guidelines and intends to further expand cooperation with the Ukrainian Armed Forces in unmanned sys",
+      "url": "https://www.ukrinform.net/rubric-ato/4197298-bundeswehr-incorporates-ukraines-combat-experience-into-new-army-doctrine.html",
+      "published": "2026-12-21T05:24:00+02:00",
+      "source": "Ukrinform",
+      "region": "Europe",
+      "region_key": "europe"
+    },
+    {
+      "title": "Air India reports staff to police over theft of plane parts",
+      "summary": "Air India has filed a complaint with police against some of its staff, alleging that they stole safety-critical aircraft parts and sold them to outside dealers, with some offered to buyers in the Midd",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3378815/air-india-reports-staff-police-over-theft-plane-parts",
+      "published": "2026-12-21T05:22:20+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+      "summary": "Torrential rains in San Vicente leave one person missing and homes buried under mud, rocks and debris.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+      "published": "2026-12-21T05:20:53+00:00",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
       "title": "Israel’s defence minister gives Hamas three months to disarm or face action",
       "summary": "He warned that Israel would use ‘all means at its disposal’ to disarm Hamas if the group failed to do so within three months.",
       "url": "https://www.straitstimes.com/world/middle-east/israels-defence-minister-gives-hamas-three-months-to-disarm-or-face-action",
@@ -40,6 +1570,114 @@
       "source": "Straits Times",
       "region": "Asia",
       "region_key": "asia"
+    },
+    {
+      "title": "Hong Kong threatens crackdown after tourists scale Po Pin Chau trail barriers",
+      "summary": "Hong Kong authorities have vowed “decisive action” after footage appeared to show tourists scrambling over barriers blocking an unofficial trail to Po Pin Chau, a popular Unesco geological site in Sai",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3378814/hong-kong-vows-decisive-action-after-tourists-climb-barriers-reach-po-pin-chau",
+      "published": "2026-12-21T05:15:21+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "All aboard: what foreign travellers need to know about China’s high-speed railways",
+      "summary": "Increasing numbers of foreign visitors are using China’s rail network after the expansion of visa-free entry led to a surge in tourist numbers.\nThe first 10 months of the year saw visitors taking 22.5",
+      "url": "https://www.scmp.com/news/china/article/3378813/all-aboard-what-foreign-travellers-need-know-about-chinas-high-speed-railways",
+      "published": "2026-12-21T05:12:35+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Nigeria: Atiku Says Bloomberg 2027 Projection Explains 'Plot' to Remove Him From Ballot",
+      "summary": "[Leadership] Former Vice President and presidential candidate of the African Democratic Congress (ADC), Atiku Abubakar, has called on Nigerians to unite to bring an end to what he described as the rui",
+      "url": "https://allafrica.com/stories/202612210104.html",
+      "published": "2026-12-21T05:07:06+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "China detains 60 people in diseased pork scandal",
+      "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T05:06:46+00:00",
+      "source": "BBC",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Houthi Attacks Are Fueled by U.S. Software",
+      "summary": "The decisive layer of modern war has shifted away from hardware, but government is yet to catch up.",
+      "url": "https://foreignpolicy.com/2026/12/21/houthi-attacks-ai-software/",
+      "published": "2026-12-21T05:01:46+00:00",
+      "source": "Foreign Policy",
+      "region": "Global",
+      "region_key": "all"
+    },
+    {
+      "title": "Over 120 Migrants From Myanmar, Bangladesh Found on Thai Island",
+      "summary": "Thai police launched a human trafficking investigation after discovering an abandoned island camp where migrants were allegedly held for ransom.",
+      "url": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/over-120-migrants-from-myanmar-bangladesh-found-on-thai-island.html",
+      "published": "2026-12-21T04:59:42+00:00",
+      "source": "Irrawaddy",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "More graduates in a pickle as EdU master’s degree rejected by mainland China after HKU row",
+      "summary": "Hong Kong’s education authorities have called on tertiary institutions in the city to protect students’ interests after graduates of a second local university found that their master’s degree in educa",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3378809/more-graduates-pickle-edu-masters-degree-rejected-mainland-china-after-hku-row",
+      "published": "2026-12-21T04:56:30+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Somalia: Taiwan Denies Social Media Claim It Sent Tanks to Somaliland",
+      "summary": "[Horn Diplomat] Hargeisa -- Taiwan's representative office in Somaliland on Sunday denied a claim circulating on social media that Taiwan had shipped battle tanks to Somaliland.",
+      "url": "https://allafrica.com/stories/202612210082.html",
+      "published": "2026-12-21T04:55:16+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Israel suspected in Iranian scientist assassination",
+      "summary": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+      "published": "2026-12-21T04:47:03+00:00",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
+      "title": "Sudan: 51 Held in Sudan Prison On Political Charges for Nearly Three Years - Emergency Lawyers",
+      "summary": "[Dabanga] White Nile State -- The Emergency Lawyers group says 51 people have been held in El Houtiya prison in White Nile state for nearly three years over what it says are politically motivated accu",
+      "url": "https://allafrica.com/stories/202612210058.html",
+      "published": "2026-12-21T04:39:19+00:00",
+      "source": "AllAfrica",
+      "region": "Africa",
+      "region_key": "africa"
+    },
+    {
+      "title": "Marcos picks ex-comedian Sotto for Philippine VP after Duterte’s ousting",
+      "summary": "⁠Philippine President Ferdinand Marcos ⁠Jnr on Monday nominated ⁠former comedian and long-time Senator Vicente Sotto as his vice-president, four days after Sara Duterte was ousted from the post in an ",
+      "url": "https://www.scmp.com/week-asia/politics/article/3378803/marcos-picks-ex-comedian-sotto-philippine-vp-after-dutertes-ousting",
+      "published": "2026-12-21T04:39:03+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+      "summary": "The Barisan Nasional coalition&#039;s leader says all its ministers will resign, a move that may trigger an early election.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+      "published": "2026-12-21T04:34:18+00:00",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "region_key": "middle-east"
     },
     {
       "title": "Pope hopes truce between Ukraine and Russia will pave the way for full ceasefire",
@@ -69,6 +1707,15 @@
       "region_key": "asia"
     },
     {
+      "title": "Beijing sees stalled US$14b Taiwan arms sale as a test of US sincerity: former official",
+      "summary": "Beijing views America’s stalled US$14 billion arms package for Taiwan as a test of Washington’s sincerity and remains realistic about prospects for the sale and any subsequent ones, according to a key",
+      "url": "https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official",
+      "published": "2026-12-21T04:00:04+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
       "title": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
       "summary": "Dec 20 - President Volodymyr Zelenskiy thanked Canada on Sunday for a decision that he said would enable Ukraine to secure around $3.15 billion in support for its 2027 budget.",
       "url": "https://www.straitstimes.com/world/europe/ukraine-secures-3-15-billion-from-canada-for-2027-budget-zelenskiy-says",
@@ -87,6 +1734,15 @@
       "region_key": "asia"
     },
     {
+      "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+      "summary": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+      "published": "2026-12-21T03:41:30+00:00",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
       "title": "Kyrgyzstan moves against crypto firms accused of helping Russia evade EU sanctions",
       "summary": "Kyrgyzstan will suspend Bit Uni Broker’s license effective January 8, 2027, pending clarification of all the circumstances. The company is subject to EU sanctions.",
       "url": "https://www.ukrinform.net/rubric-economy/4197235-kyrgyzstan-moves-against-crypto-firms-accused-of-helping-russia-evade-eu-sanctions.html",
@@ -94,6 +1750,42 @@
       "source": "Ukrinform",
       "region": "Europe",
       "region_key": "europe"
+    },
+    {
+      "title": "Ecuador's El Niño-related flood death toll more than doubles to 19",
+      "summary": "Ecuador’s death toll from severe flooding linked to the El Niño weather pattern has risen to 19, with rescuers continuing to search for a missing person after torrential rains devastated a coastal tow",
+      "url": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
+      "published": "2026-12-21T03:25:56+00:00",
+      "source": "France 24",
+      "region": "Global",
+      "region_key": "all"
+    },
+    {
+      "title": "15 scientists and experts who left the United States to pursue careers in China in 2026",
+      "summary": "With more scientists and experts leaving the United States for China this year, we have put together 15 of them whose stories resonated with our readers. If you would like to see more of our reporting",
+      "url": "https://www.scmp.com/news/china/science/article/3377402/15-scientists-and-experts-who-left-united-states-pursue-careers-china-2026",
+      "published": "2026-12-21T03:20:08+00:00",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "region_key": "asia"
+    },
+    {
+      "title": "US strike on alleged drug boat in Caribbean kills four",
+      "summary": "The United States reported that four people were killed in a strike on Saturday night against a vessel that, according to Washington, was carrying drugs in the Caribbean Sea. It was the second strike ",
+      "url": "https://en.mercopress.com/2026/12/21/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "published": "2026-12-21T03:15:00+00:00",
+      "source": "MercoPress",
+      "region": "Americas",
+      "region_key": "americas"
+    },
+    {
+      "title": "US Senate passes new chip export controls in wake of Nvidia scandal",
+      "summary": "The US Senate unanimously approved new export controls on artificial intelligence chips in the early hours of Sunday, amid the controversy over the alleged diversion of Nvidia processors to China. The",
+      "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "published": "2026-12-21T03:09:00+00:00",
+      "source": "MercoPress",
+      "region": "Americas",
+      "region_key": "americas"
     },
     {
       "title": "Malaysia’s Barisan Nasional quits PM Anwar’s government",
@@ -265,6 +1957,15 @@
       "source": "Ukrinform",
       "region": "Europe",
       "region_key": "europe"
+    },
+    {
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T00:12:22+00:00",
+      "source": "BBC",
+      "region": "Asia",
+      "region_key": "asia"
     },
     {
       "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
@@ -1932,6 +3633,15 @@
       "region_key": "middle-east"
     },
     {
+      "title": "A lifeline in the dark: SAHAR answers Israel's growing mental health crisis",
+      "summary": "As Israeli youth continue to experience emotional distress at alarming levels, SAHAR’s round-the-clock text hotline provides an immediate and anonymous source of help and relief.",
+      "url": "https://www.jpost.com/health-and-wellness/mind-and-spirit/article-918757",
+      "published": "2026-12-20T13:46:00+00:00",
+      "source": "Jerusalem Post",
+      "region": "Middle East",
+      "region_key": "middle-east"
+    },
+    {
       "title": "AlUla Arts Festival returns with ‘Rhythms of the Earth’",
       "summary": "ALULA: The AlUla Arts Festival will return for its sixth edition from Jan. 15 to Feb. 6, 2027, bringing together Saudi and international artists for a program of exhibitions, performances and cultural",
       "url": "https://www.arabnews.com/saudi-arabia/alula-arts-festival-returns-with-rhythms-of-the-earth-3017154",
@@ -2308,6 +4018,15 @@
       "source": "Ukrinform",
       "region": "Europe",
       "region_key": "europe"
+    },
+    {
+      "title": "Jordan executes three men over deadly church shooting",
+      "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T11:32:25+00:00",
+      "source": "BBC",
+      "region": "Middle East",
+      "region_key": "middle-east"
     },
     {
       "title": "Serbia asks foreign investigators for help as US intelligence points to Russia’s military spies over the TNT plant blasts",
@@ -7123,6 +8842,15 @@
       "source": "The Hindu",
       "region": "Asia",
       "region_key": "asia"
+    },
+    {
+      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+      "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+      "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T01:58:10+00:00",
+      "source": "BBC",
+      "region": "Americas",
+      "region_key": "americas"
     },
     {
       "title": "Death toll in Serbia's explosives factory blast rises to 16",
@@ -66246,6 +67974,15 @@
       "region_key": "middle-east"
     },
     {
+      "title": "Why are Cubans scavenging for goods on a beach?",
+      "summary": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
+      "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T23:00:13+00:00",
+      "source": "BBC",
+      "region": "Americas",
+      "region_key": "americas"
+    },
+    {
       "title": "Russian strike damages Suspilne central office in Kyiv",
       "summary": "As a result of Russian shelling on the evening of 4 December, the premises of “Suspilne”central office in Kyiv were damaged.",
       "url": "https://www.ukrinform.net/rubric-ato/4191868-russian-strike-damages-suspilne-central-office-in-kyiv.html",
@@ -119661,15 +121398,6 @@
       "region_key": "europe"
     },
     {
-      "title": "Denmark pushes EU to tighten curbs on Russians after foiled plot, message to member states shows",
-      "summary": "Denmark will present its proposals at a meeting of EU ambassadors in Brussels on Nov 23.",
-      "url": "https://www.straitstimes.com/world/europe/denmark-pushes-eu-to-tighten-curbs-on-russians-after-foiled-plot-message-to-member-states-shows",
-      "published": "2026-11-21T18:50:35+08:00",
-      "source": "Straits Times",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
       "title": "Louisiana man charged with killing woman on hiking trail and murdering co-worker with crossbow",
       "summary": "Jared Schurr arrested in Mississippi after Lizeht Rodriguez and Woodrow Scott died in otherwise unrelated killingsA man recently strangled a woman to death whom he did not know along a hiking trail no",
       "url": "https://www.theguardian.com/us-news/2026/nov/21/louisiana-mississippi-hiking-trail-crossbow-murder-charges",
@@ -119866,15 +121594,6 @@
       "source": "The Guardian",
       "region": "Global",
       "region_key": "all"
-    },
-    {
-      "title": "French policemen convicted of racist assault on music producer",
-      "summary": "The men were sentenced to various prison terms with all of them banned from working in the police force again.",
-      "url": "https://www.straitstimes.com/world/europe/french-policemen-convicted-of-racist-assault-on-music-producer",
-      "published": "2026-11-21T17:45:38+08:00",
-      "source": "Straits Times",
-      "region": "Asia",
-      "region_key": "asia"
     },
     {
       "title": "After nearly three-month delay, police submit charge sheet in Hina Javed murder case",
@@ -120111,15 +121830,6 @@
       "region_key": "middle-east"
     },
     {
-      "title": "Iran-U.S. negotiations stalled over uranium enrichment dispute, mediators warn of renewed conflict, says reports",
-      "summary": "The diplomatic deadlock comes amid continuing tensions between Washington and Tehran, with both countries yet to reach an understanding on the future of Iran's nuclear programme",
-      "url": "https://www.thehindu.com/news/international/iran-us-negotiations-stalled-over-uranium-enrichment-dispute-mediators-warn-of-renewed-conflict-says-reports/article71727934.ece",
-      "published": "2026-11-21T16:08:24+05:30",
-      "source": "The Hindu",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
       "title": "'Will throw keys back to UN': Trump-appointed Board of Peace adviser says Israel blocking efforts",
       "summary": "'Will throw keys back to UN': Trump-appointed Board of Peace adviser says Israel blocking efforts\n\n    \n    \n\n        \n    \n                A senior adviser to the US-led Board of Peace for Gaza has s",
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/will-throw-keys-back-un-trump-appointed-board-peace-adviser-says-israel",
@@ -120145,15 +121855,6 @@
       "source": "France 24",
       "region": "Global",
       "region_key": "all"
-    },
-    {
-      "title": "UK maritime agency reports two tanker incidents near Oman; Iran says vessel hit mine east of Hormuz",
-      "summary": "Nov 21 - A tanker sailing outbound through the Strait of Hormuz was hit on its stern by an unidentified projectile about 11 nautical miles north of Oman's Khasab, the United Kingdom Maritime Trade Ope",
-      "url": "https://www.straitstimes.com/world/europe/tanker-hit-by-unknown-projectile-near-omans-khasab-ukmto-says",
-      "published": "2026-11-21T16:00:26+08:00",
-      "source": "Straits Times",
-      "region": "Asia",
-      "region_key": "asia"
     },
     {
       "title": "France: Demonstrations losing steam as movement enters sixth week",
@@ -120226,15 +121927,6 @@
       "source": "Middle East Eye",
       "region": "Middle East",
       "region_key": "middle-east"
-    },
-    {
-      "title": "Bangladesh Minister vows action against those behind arson, blames Awami League-linked groups, says reports",
-      "summary": "Humaiun Kobir said law enforcement agencies were working to bring those responsible to justice and alleged that the Awami League’s leadership, including those based abroad, was encouraging the attacks",
-      "url": "https://www.thehindu.com/news/international/bangladesh-minister-vows-action-against-those-behind-arson-blames-awami-league-linked-groups-says-reports/article71727826.ece",
-      "published": "2026-11-21T15:25:13+05:30",
-      "source": "The Hindu",
-      "region": "Asia",
-      "region_key": "asia"
     },
     {
       "title": "Russian drone strikes residential area in Poltava region",
@@ -120345,15 +122037,6 @@
       "region_key": "europe"
     },
     {
-      "title": "Russia dusts off its pre-war demands as the U.S. raises discussing European security at Ukraine talks",
-      "summary": "The proposal to discuss broader security arrangements for Europe was floated by Donald Trump’s envoys, and that has worried Ukraine and its Western allies, who fear it will play into Moscow’s hands an",
-      "url": "https://www.thehindu.com/news/international/russia-dusts-off-its-pre-war-demands-as-the-us-raises-discussing-european-security-at-ukraine-talks/article71727588.ece",
-      "published": "2026-11-21T14:41:27+05:30",
-      "source": "The Hindu",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
       "title": "Africa: Presidents And Government Leaders Discuss Strengthening Strategic Partnerships And Expanding Cooperation With The UAE",
       "summary": "[WGS] The Leaders' Meeting, held as part of the World Governments Summit Dialogue for Latin America and the Caribbean, explored ways to strengthen the strategic partnership between the UAE and countri",
       "url": "https://allafrica.com/stories/202611210136.html",
@@ -120379,15 +122062,6 @@
       "source": "Jerusalem Post",
       "region": "Middle East",
       "region_key": "middle-east"
-    },
-    {
-      "title": "Fire at power station in Iraq’s Basra kills at least 4, injures 35",
-      "summary": "Iraq’s Electricity Ministry said the incident involved a gas pipeline supplying the power station.",
-      "url": "https://www.straitstimes.com/world/middle-east/iraq-fire-at-basra-power-station-kills-at-least-four-injures-30",
-      "published": "2026-11-21T14:25:25+08:00",
-      "source": "Straits Times",
-      "region": "Asia",
-      "region_key": "asia"
     },
     {
       "title": "Could Iran reverse its stated policy of a civil-only nuclear programme?",
@@ -120516,15 +122190,6 @@
       "region_key": "africa"
     },
     {
-      "title": "States agree to UN talks aiming to regulate ‘killer robots’ by 2028",
-      "summary": "About 100 countries backed strict limits, while the US, Russia and Israel opposed them.",
-      "url": "https://www.straitstimes.com/world/europe/states-agree-to-un-talks-aiming-to-regulate-killer-robots-by-2028",
-      "published": "2026-11-21T13:40:32+08:00",
-      "source": "Straits Times",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
       "title": "DM Khmara says Russia will need several months to raise damaged section of Kerch Bridge",
       "summary": "Minister of Defense of Ukraine Yevhenii Khmara said Russia would need several months to raise the damaged section of the Kerch Bridge.",
       "url": "https://www.ukrinform.net/rubric-ato/4187121-dm-khmara-says-russia-will-need-several-months-to-raise-damaged-section-of-kerch-bridge.html",
@@ -120552,42 +122217,6 @@
       "region_key": "europe"
     },
     {
-      "title": "Key takeaways from the Quad, ASEAN-India, and East Asia Summits in Manila | Explained",
-      "summary": "Apart from the bilateral visits, Mr. Modi’s multilateral ASEAN engagements showed a growing desire to work more closely with the grouping at a time when global powers are working in a more unilateral ",
-      "url": "https://www.thehindu.com/news/international/key-takeaways-from-the-quad-asean-india-and-east-asia-summitsin-manila-explained/article71727587.ece",
-      "published": "2026-11-21T13:10:37+05:30",
-      "source": "The Hindu",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Heating Main Break Leaves 40K Without Heat in Russia’s Far East",
-      "summary": "“Our homes are getting cold, the kids are at home and it’s almost minus 15 outside,” one resident wrote in a local Telegram channel.",
-      "url": "https://www.themoscowtimes.com/2026/11/21/heating-main-break-leaves-40k-without-heat-in-russias-far-east-a94340",
-      "published": "2026-11-21T13:09:59+03:00",
-      "source": "Moscow Times",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "Heating Main Break Leaves 40K Without Heat in Khabarovsk",
-      "summary": "“Our homes are getting cold, the kids are at home and it’s almost minus 15 outside,” one resident wrote in a local Telegram channel.",
-      "url": "https://www.themoscowtimes.com/2026/11/21/heating-main-break-leaves-40k-without-heat-in-khabarovsk-a94340",
-      "published": "2026-11-21T13:09:00+03:00",
-      "source": "Moscow Times",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "Von der Leyen condemns assassination attempt against U.S.-Ukrainian citizen in Denmark, pledges new EU security strategy",
-      "summary": "European Commission President Ursula von der Leyen has strongly condemned an assassination plot against a U.S. and Ukrainian citizen in Denmark, allegedly orchestrated by Russian intelligence services",
-      "url": "https://www.ukrinform.net/rubric-polytics/4187100-von-der-leyen-condemns-assassination-attempt-against-usukrainian-citizen-in-denmark-pledges-new-eu-security-strategy.html",
-      "published": "2026-11-21T13:05:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
       "title": "US pursuit of ‘Trump-class’ warships has blown cost of new fleet by billions, report warns",
       "summary": "Iran war stretching fleet’s capacity, navy chief admits, as CBO finds estimated cost of new ships ‘unrealistically low’The US navy’s commitment to the new Trump-class battleships has blown out the cos",
       "url": "https://www.theguardian.com/us-news/2026/nov/21/trump-class-warships",
@@ -120595,24 +122224,6 @@
       "source": "The Guardian",
       "region": "Global",
       "region_key": "all"
-    },
-    {
-      "title": "Iraq fire at Basra power station kills at least four, injures 30",
-      "summary": "Civil defence ‌teams brought the fire at the Hartha ‌power station north of Basra ‌under ⁠control after firefighters responded ⁠to the incident, says Iraq’s state news agency",
-      "url": "https://www.thehindu.com/news/international/fire-at-basras-hartha-power-station-in-iraq/article71727609.ece",
-      "published": "2026-11-21T12:59:42+05:30",
-      "source": "The Hindu",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "From Crimea to Kyiv, Bridges Become Targets in Russia’s War on Ukraine",
-      "summary": "Ukraine’s destruction of the Crimean Bridge’s road span and Russia’s strikes on Kyiv’s bridges mark the latest stages of each side’s war strategy.",
-      "url": "https://www.themoscowtimes.com/2026/11/21/from-crimea-to-kyiv-bridges-become-targets-in-russias-war-on-ukraine-a94335",
-      "published": "2026-11-21T12:57:00+03:00",
-      "source": "Moscow Times",
-      "region": "Europe",
-      "region_key": "europe"
     },
     {
       "title": "Asian Gaelic Games brings 2-day celebration of all things Irish to Hong Kong",
@@ -120678,15 +122289,6 @@
       "region_key": "africa"
     },
     {
-      "title": "Ukrainian forces strike bridge, ammunition depot and Russian command posts",
-      "summary": "On November 20 and overnight into November 21, Ukraine’s Defense Forces struck a bridge, an ammunition depot and command posts of the Russian military.",
-      "url": "https://www.ukrinform.net/rubric-ato/4187102-ukrainian-forces-strike-bridge-ammunition-depot-and-russian-command-posts.html",
-      "published": "2026-11-21T12:42:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
       "title": "Drone attack sets Russian cargo ship ablaze in Gulf of Finland",
       "summary": "A Russian cargo ship caught fire after a drone strike in international waters in the Gulf of Finland on Saturday, Finnish authorities said. Helsinki alerted NATO and imposed temporary restrictions in ",
       "url": "https://www.france24.com/en/europe/20261121-drone-attack-sets-russian-cargo-ship-ablaze-in-gulf-of-finland",
@@ -120703,24 +122305,6 @@
       "source": "AllAfrica",
       "region": "Africa",
       "region_key": "africa"
-    },
-    {
-      "title": "Chinaman or doosra",
-      "summary": "IT is well-nigh impossible to be so dependent on and enamoured of our dear friend China and not try to emulate it. Two huge economies share long land borders with us; both got their start around the s",
-      "url": "https://www.dawn.com/news/2046076/chinaman-or-doosra",
-      "published": "2026-11-21T12:32:04+05:00",
-      "source": "Dawn",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "FBI, US Agriculture Department breached by hackers: reports",
-      "summary": "The US Agriculture Department and the Federal Bureau of Investigation (FBI) were breached by hackers in cyberattacks, US media reported on Saturday, as concerns deepened over the recent spate of tech ",
-      "url": "https://www.dawn.com/news/2046105/fbi-us-agriculture-department-breached-by-hackers-reports",
-      "published": "2026-11-21T12:31:03+05:00",
-      "source": "Dawn",
-      "region": "Asia",
-      "region_key": "asia"
     },
     {
       "title": "Sudan’s elderly face hardship and heartbreak in a life of displacement",
@@ -120768,15 +122352,6 @@
       "region_key": "all"
     },
     {
-      "title": "President, First Lady honor Heavenly Hundred Heroes at renovated memorial site",
-      "summary": "On the Day of Dignity and Freedom, President Volodymyr Zelensky and First Lady Olena Zelenska paid tribute to the Ukrainians who were killed during the Revolution of Dignity at a renovated memorial si",
-      "url": "https://www.ukrinform.net/rubric-society/4187096-president-first-lady-honor-heavenly-hundred-heroes-at-renovated-memorial-site.html",
-      "published": "2026-11-21T12:19:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
       "title": "Strait of Hormuz: Athlete swims through war zone to expose war's environmental toll",
       "summary": "British endurance swimmer Lewis Pugh completed a 15-kilometre swim through the Strait of Hormuz over three days in November 2026, braving explosions and burning tankers nearby. His three-day challenge",
       "url": "http://www.africanews.com/2026/11/21/strait-of-hormuz-athlete-swims-through-war-zone-to-expose-wars-environmental-toll/",
@@ -120793,15 +122368,6 @@
       "source": "France 24",
       "region": "Global",
       "region_key": "all"
-    },
-    {
-      "title": "Von der Leyen Condemns Russian Plot to Assassinate U.S.-Ukrainian in Denmark",
-      "summary": "\"This was an attack on EU soil. And it is unacceptable,\" she said.",
-      "url": "https://www.themoscowtimes.com/2026/11/21/von-der-leyen-condemns-russian-plot-to-assassinate-us-ukrainian-in-denmark-a94339",
-      "published": "2026-11-21T12:15:19+03:00",
-      "source": "Moscow Times",
-      "region": "Europe",
-      "region_key": "europe"
     },
     {
       "title": "Israeli army launches renewed attacks on southern Lebanese towns",
@@ -120856,15 +122422,6 @@
       "source": "ME Monitor",
       "region": "Middle East",
       "region_key": "middle-east"
-    },
-    {
-      "title": "Russian forces hit industrial facility in Rivne region overnight, one person injured",
-      "summary": "Russian forces attacked a civilian industrial facility in the Rivne region overnight on November 21, injuring one person.",
-      "url": "https://www.ukrinform.net/rubric-ato/4187093-russian-forces-hit-industrial-facility-in-rivne-region-overnight-one-person-injured.html",
-      "published": "2026-11-21T11:58:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
     },
     {
       "title": "Mexico captures FBI-wanted cartel boss in military raid",
@@ -120939,15 +122496,6 @@
       "region_key": "middle-east"
     },
     {
-      "title": "Injury toll in Russian attacks on Kryvyi Rih rises to 60",
-      "summary": "The number of people injured in Russian attacks on Kryvyi Rih has risen to 60, with 28 people remaining in hospital.",
-      "url": "https://www.ukrinform.net/rubric-ato/4187086-injury-toll-in-russian-attacks-on-kryvyi-rih-rises-to-60.html",
-      "published": "2026-11-21T11:35:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
       "title": "Rejoining EU ‘on the table’ as UK makes deals on trade and young people",
       "summary": "All options open in future talks, says Ed Miliband, while prime minister hails ‘a good day for Britain and Europe’The UK rejoining the EU could be on the table in informal discussions between Andy Bur",
       "url": "https://www.theguardian.com/politics/2026/nov/21/rejoining-eu-uk-trade-youth-deals-ed-miliband",
@@ -120975,15 +122523,6 @@
       "region_key": "middle-east"
     },
     {
-      "title": "Yemen’s Houthis launch strikes after Saudi coalition’s 'special operation'",
-      "summary": "Yemen’s Houthis launched strikes on the Saudi capital Riyadh on Saturday, after vowing reprisals for a “special operation” by the Saudi-led coalition fighting them.\nSaudi Arabia has been battling a su",
-      "url": "https://www.dawn.com/news/2046096/yemens-houthis-launch-strikes-after-saudi-coalitions-special-operation",
-      "published": "2026-11-21T11:31:47+05:00",
-      "source": "Dawn",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
       "title": "Satellite images reveal UAE military buildup at Somali airfields - report",
       "summary": "An analysis of satellite images by the NYT traced the expansion of facilities at Berbera, in the breakaway region of Somaliland, and Bosaso, in Somalia's Puntland region.",
       "url": "https://www.jpost.com/middle-east/article-915630",
@@ -120998,906 +122537,6 @@
       "url": "https://www.middleeastmonitor.com/20261121-syria-intercepts-weapons-shipment-bound-for-lebanon/",
       "published": "2026-11-21T11:24:20+00:00",
       "source": "ME Monitor",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Major regional sports law body to set up Hong Kong base by year end: minister",
-      "summary": "A major regional sports law organisation will establish its headquarters in Hong Kong by the end of the year, the city’s deputy justice minister has revealed, while a lawmaker has hinted that more reg",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3375331/major-regional-sports-law-body-set-hong-kong-base-year-end-minister",
-      "published": "2026-11-21T11:18:40+00:00",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Russian forces strike civilian and energy infrastructure in Zhytomyr region, two people injured",
-      "summary": "Two people, a local resident and a foreign national, were injured in Russian attacks on the Zhytomyr region.",
-      "url": "https://www.ukrinform.net/rubric-ato/4187081-russian-forces-strike-civilian-and-energy-infrastructure-in-zhytomyr-region-two-people-injured.html",
-      "published": "2026-11-21T11:15:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "Iran says it downed US drone over Qeshm Island",
-      "summary": "Iran says it downed US drone over Qeshm Island\n\n    \n    \n\n        \n    \n                Iran’s Islamic Revolutionary Guard Corps has said that it has destroyed a US Predator drone over Qeshm Island i",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-it-downed-us-drone-over-qeshm-island",
-      "published": "2026-11-21T11:12:41+00:00",
-      "source": "Middle East Eye",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Migrants caravan in Mexico walks towards US border",
-      "summary": "Around 300 migrants have crossed from Guatemala into Mexico, hoping to reach the United States.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/migrants-caravan-in-mexico-walks-towards-us-border?traffic_source=rss",
-      "published": "2026-11-21T11:04:10+00:00",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Russian missiles hit Poland: What happened, and could NATO respond?",
-      "summary": "Warsaw accuses Moscow of intentional provocation, but bar for triggering NATO&#039;s collective defence clause remains high.",
-      "url": "https://www.aljazeera.com/news/2026/11/21/russian-missiles-hit-poland-what-happened-and-could-nato-respond?traffic_source=rss",
-      "published": "2026-11-21T11:02:49+00:00",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Deadly fire engulfs power station in southern Iraq",
-      "summary": "At least four people were killed and 30 injured after a fire tore through the Hartha power station complex.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/deadly-fire-engulfs-power-station-in-southern-iraq?traffic_source=rss",
-      "published": "2026-11-21T11:02:29+00:00",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Haitians excited but uneasy as El Salvador troops fight gangs",
-      "summary": "Foreign combatants in Port-au-Prince welcomed by many after years of gang control but some fear offensive could exacerbate volatile situationA bullet-peppered mural of the Haitian striker Emmanuel San",
-      "url": "https://www.theguardian.com/world/2026/nov/21/excitement-unease-haiti-el-salvador-troops-gangs-war-bukele",
-      "published": "2026-11-21T11:00:57+00:00",
-      "source": "The Guardian",
-      "region": "Global",
-      "region_key": "all"
-    },
-    {
-      "title": "Did Democrats fail Florida? Angie Nixon on ‘missed opportunity’ in midterms",
-      "summary": "The party invested in key battlegrounds, netting stunning wins at the expense of candidates in Florida and LouisianaTo call it a blue wave, said the Florida governor, Ron DeSantis, would be an epic un",
-      "url": "https://www.theguardian.com/us-news/2026/nov/21/democrats-florida-midterm-election-loss",
-      "published": "2026-11-21T11:00:55+00:00",
-      "source": "The Guardian",
-      "region": "Global",
-      "region_key": "all"
-    },
-    {
-      "title": "Iran urges world to remember scores of children killed in US airstrikes on school",
-      "summary": "Iran&#8217;s mission to the UN on Friday urged the international community to remember the children killed in US airstrikes on an Iranian school on Feb. 28 and draw attention to the suffering of survi",
-      "url": "https://www.middleeastmonitor.com/20261121-iran-urges-world-to-remember-scores-of-children-killed-in-us-airstrikes-on-school/",
-      "published": "2026-11-21T10:59:56+00:00",
-      "source": "ME Monitor",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Kyiv reports damage in three districts after morning Russian attack, two people injured",
-      "summary": "Two people were injured in a Russian attack on Kyiv in the morning of November 21. Residential buildings were damaged in three districts, while water supply disruptions were reported in five districts",
-      "url": "https://www.ukrinform.net/rubric-ato/4187078-kyiv-reports-damage-in-three-districts-after-morning-russian-attack-two-people-injured.html",
-      "published": "2026-11-21T10:56:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "'Accept cookies'? Russia collects data from swaths of unknowing Swedes",
-      "summary": "A Russian tech firm backed by an oligarch close to President Vladimir Putin has secretly been collecting data from hundreds of thousands – possibly millions – of Swedes, a newspaper investigation foun",
-      "url": "https://www.france24.com/en/europe/20261121-accept-cookies-russia-collected-data-swaths-unknowing-swedes",
-      "published": "2026-11-21T10:55:32+00:00",
-      "source": "France 24",
-      "region": "Global",
-      "region_key": "all"
-    },
-    {
-      "title": "Usman Khawaja and David Warner taken off air over Australia’s Sandpapergate",
-      "summary": "Ex-Australia cricketers Khawaja and Warner taken off air having been most outspoken over 2018 scandal in South Africa.",
-      "url": "https://www.aljazeera.com/sports/2026/11/21/usman-khawaja-and-david-warner-taken-off-air-over-australias-sandpapergate?traffic_source=rss",
-      "published": "2026-11-21T10:54:22+00:00",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Gaza border population tops pre-October 7 levels as grassroots movement pushes for region’s future",
-      "summary": "The Gaza border region now has about 5,000 more residents than before October 7, and a grassroots movement wants a say in its next 20 years.",
-      "url": "https://www.jpost.com/israel-news/article-915629",
-      "published": "2026-11-21T10:51:08+00:00",
-      "source": "Jerusalem Post",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Countries open path towards 'killer robots' pact",
-      "summary": "Countries agreed on Saturday to open a path towards finding an international agreement on regulating lethal autonomous weapons systems, though campaigners seeking to stop so-called killer robots were ",
-      "url": "https://www.dawn.com/news/2046098/countries-open-path-towards-killer-robots-pact",
-      "published": "2026-11-21T10:50:52+05:00",
-      "source": "Dawn",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Demolition notices for buildings in Hebron provoke fear among Palestinians",
-      "summary": "Palestinians fear forced displacement as Israeli authorities target legally licensed homes in West Bank.",
-      "url": "https://www.aljazeera.com/news/2026/11/21/demolition-notices-for-buildings-in-area-a-of-hebron-spark-fear-among-palestinians?traffic_source=rss",
-      "published": "2026-11-21T10:38:13+00:00",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Crimean bridge, which Putin uses to transport weapons, to not remain standing, Zelensky says",
-      "summary": "Russian leader Vladimir Putin uses the Kerch Bridge to transport large quantities of military equipment to temporarily occupied Ukrainian territory. Therefore, the bridge \"will not remain standing.\"",
-      "url": "https://www.ukrinform.net/rubric-ato/4187063-crimean-bridge-which-putin-uses-to-transport-weapons-to-not-remain-standing-zelensky-says.html",
-      "published": "2026-11-21T10:37:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "'Unacceptable': EU chief condemns alleged Russian plot to kill US-Ukrainian citizen",
-      "summary": "European Commission President Ursula von der Leyen condemned an alleged Russian intelligence plot to assassinate a US-Ukrainian citizen in Denmark, vowing full solidarity with Copenhagen.",
-      "url": "https://www.france24.com/en/europe/20261121-unacceptable-eu-chief-condemns-alleged-russian-plot-to-kill-us-ukrainian-citizen",
-      "published": "2026-11-21T10:32:36+00:00",
-      "source": "France 24",
-      "region": "Global",
-      "region_key": "all"
-    },
-    {
-      "title": "Cavaliers’ Harden passes Bryant, closes on Jordan in NBA 50-point game list",
-      "summary": "James Harden climbs NBA career record list in leading Cleveland Cavaliers to 128-119 win over Indiana Pacers.",
-      "url": "https://www.aljazeera.com/sports/2026/11/21/cavaliers-james-harden-closes-on-michael-jordan-in-nba-50-point-game-list?traffic_source=rss",
-      "published": "2026-11-21T10:27:23+00:00",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Denmark accuses Russia of plotting to assassinate US-Ukrainian rapper",
-      "summary": "The Russian embassy in Denmark has denied the allegation, which has led to Russia's defence attaché being expelled.",
-      "url": "https://www.bbc.co.uk/news/articles/cmde1lj4yjxno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-21T10:26:36+00:00",
-      "source": "BBC",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "Nations agree to ‘elaborate’ on rules for AI-run ‘killer robots’ by 2028",
-      "summary": "Members of the UN&#039;s Convention on Certain Conventional Weapons fail to agree on swift adoption of legally binding rules.",
-      "url": "https://www.aljazeera.com/news/2026/11/21/nations-agree-to-draft-rules-for-killer-robots-at-arms-control-summit?traffic_source=rss",
-      "published": "2026-11-21T10:25:29+00:00",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "UKMTO reports two tanker strikes near Khasab as Iran claims tanker hit mine in restricted area",
-      "summary": "One tanker was hit on its stern 11 nautical miles north of Khasab, and another in its engine room 17 nautical miles east, about 50 minutes later.",
-      "url": "https://www.jpost.com/middle-east/article-915628",
-      "published": "2026-11-21T10:24:49+00:00",
-      "source": "Jerusalem Post",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Russian attack in Vinnytsia region leaves one injured, business facility damaged",
-      "summary": "A woman was injured in a Russian attack in the Vinnytsia region, while civilian facilities and vehicles were damaged.",
-      "url": "https://www.ukrinform.net/rubric-ato/4187062-russian-attack-in-vinnytsia-region-leaves-one-injured-business-facility-damaged.html",
-      "published": "2026-11-21T10:21:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "Kushner floated NATO membership for Ukraine if it cedes Donbas to Russia in peace talks - report",
-      "summary": "The idea was discussed with Zelensky and European officials at a Dublin military airfield last week, according to The Wall Street Journal.",
-      "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-915627",
-      "published": "2026-11-21T10:19:57+00:00",
-      "source": "Jerusalem Post",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Was Vladimir Putin 'snubbed' by Xi Jinping? Viral handshake video is AI fake",
-      "summary": "A viral video appearing to show China's Xi Jinping \"snubbing\" Vladimir Putin at the APEC summit has racked up millions of views, fuelling speculation about tensions between Beijing and Moscow. But the",
-      "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261121-was-vladimir-putin-snubbed-by-xi-jinping-viral-handshake-video-is-ai-fake",
-      "published": "2026-11-21T10:16:44+00:00",
-      "source": "France 24",
-      "region": "Global",
-      "region_key": "all"
-    },
-    {
-      "title": "Cummins wins Cricket Australia's 'unanimous support' to remain Test captain",
-      "summary": "Cricket Australia threw its “unanimous support” behind Pat Cummins to remain Test captain Saturday, rejecting any suggestion his integrity had been compromised by the lingering “Sandpapergate” scandal",
-      "url": "https://www.dawn.com/news/2046094/cummins-wins-cricket-australias-unanimous-support-to-remain-test-captain",
-      "published": "2026-11-21T10:16:30+05:00",
-      "source": "Dawn",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Story time is over: Israel, it's time to grow up - opinion",
-      "summary": "Israel's leaders must answer to citizens beyond their cheering sections, and citizens must stop rewarding leaders merely for repeating what they already believe.",
-      "url": "https://www.jpost.com/opinion/article-915480",
-      "published": "2026-11-21T10:08:07+00:00",
-      "source": "Jerusalem Post",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Sun-dried yoghurt, floor dining: how migration, folding chairs reshaped Chinese food",
-      "summary": "With a history as long as China’s, some cultural traditions are bound to fade into antiquity. This is especially true of food, which can change dramatically within a single lifetime.\nSome changes are ",
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3375324/sun-dried-yoghurt-floor-dining-how-migration-folding-chairs-reshaped-chinese-food",
-      "published": "2026-11-21T10:00:11+00:00",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Explosive-laden boxes dropped from the sky: Israel’s latest weapon in Gaza",
-      "summary": "Explosive-laden boxes dropped from the sky: Israel’s latest weapon in Gaza\n\n    \n    \n\n        \n    \n                Jaber Yaseen's family was preparing the traditional maftoul dish for their Friday f",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosive-laden-boxes-dropped-sky-israels-latest-weapon-gaza",
-      "published": "2026-11-21T09:59:13+00:00",
-      "source": "Middle East Eye",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "From Crimea to Kyiv, Bridges Become Targets in Russia’s War on Ukraine",
-      "summary": "The destruction of the Crimean bridge’s road span and Russian strikes on Kyiv’s bridges mark the latest stages of each side’s war strategy.",
-      "url": "https://www.themoscowtimes.com/2026/11/21/from-crimea-to-kyiv-bridges-become-targets-in-russia-s-war-on-ukraine-a94335",
-      "published": "2026-11-21T09:57:00+00:00",
-      "source": "Moscow Times",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "Iran seeking 'good, honourable and dignified agreement': Araghchi",
-      "summary": "Iran seeking 'good, honourable and dignified agreement': Araghchi\n\n    \n    \n\n        \n    \n                Iran's Foreign Minister Abbas Araghchi has said that Iran remains open to diplomacy with the",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-seeking-good-honorable-and-dignified-agreement-araghchi",
-      "published": "2026-11-21T09:54:09+00:00",
-      "source": "Middle East Eye",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Hong Kong will not rule out whistle-blower immunity in bid-rigging law: minister",
-      "summary": "Hong Kong authorities will not rule out the inclusion of immunity provisions for whistle-blowers in proposed legal amendments to outlaw bid-rigging in building maintenance and renovation projects, the",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3375327/hong-kong-will-not-rule-out-whistle-blower-immunity-bid-rigging-law-minister",
-      "published": "2026-11-21T09:52:12+00:00",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Explosive-laden boxes dropped from the sky: Israel’s latest weapon in Gaza",
-      "summary": "Explosive-laden boxes dropped from the sky: Israel’s latest weapon in Gaza\n\n    \n    \n\n          \n      \n      \n        Submitted by \nAbdallah al-Naami\n on \nFri, 11/20/2026 - 12:08\n\n        \n      \n  ",
-      "url": "https://www.middleeasteye.net/news/explosive-laden-boxes-dropped-sky-israels-latest-weapon-gaza",
-      "published": "2026-11-21T09:51:33+00:00",
-      "source": "Middle East Eye",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Denmark accuses Russia of assassination plot, expels diplomat",
-      "summary": "Denmark has accused Moscow of being behind a failed assassination attempt targeting a Ukrainian-American rapper in Copenhagen, further escalating tensions between Europe and Russia. In response, Danis",
-      "url": "https://www.france24.com/en/denmark-accuses-russia-of-assassination-plot-expels-diplomat",
-      "published": "2026-11-21T09:51:01+00:00",
-      "source": "France 24",
-      "region": "Global",
-      "region_key": "all"
-    },
-    {
-      "title": "War update: 203 combat engagements on front line over past day, most in Pokrovsk direction",
-      "summary": "A total of 203 combat engagements between Ukraine's Defense Forces and Russian invaders were recorded along the front line on November 20.",
-      "url": "https://www.ukrinform.net/rubric-ato/4187060-war-update-203-combat-engagements-on-front-line-over-past-day-most-in-pokrovsk-direction.html",
-      "published": "2026-11-21T09:51:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "Haiti reaches deal with El Salvador to build three new prisons",
-      "summary": "The justice minister has not said how the prisons, to be constructed in collaboration with Haitian firms, wil be financed.",
-      "url": "http://www.africanews.com/2026/11/21/haiti-reaches-deal-with-el-salvador-to-build-three-new-prisons/",
-      "published": "2026-11-21T09:50:22+00:00",
-      "source": "Africanews",
-      "region": "Africa",
-      "region_key": "africa"
-    },
-    {
-      "title": "Houthis launch strikes on Saudi Arabia",
-      "summary": "Iran-backed Houthi rebels in Yemen continue to exchange strikes with the Saudi-led coalition. The coalition said it intercepted and destroyed three ballistic missiles fired towards Riyadh early on Sat",
-      "url": "https://www.france24.com/en/houthis-launch-strikes-on-saudi-arabia",
-      "published": "2026-11-21T09:49:44+00:00",
-      "source": "France 24",
-      "region": "Global",
-      "region_key": "all"
-    },
-    {
-      "title": "China commits to low-carbon electrification and help for others to improve",
-      "summary": "Exclusive: Countries at Cop31 are being urged to commit to deriving 35% of their energy from electricity by 2035Cop31 live – latest updatesChina is pushing for rapid electrification of its economy usi",
-      "url": "https://www.theguardian.com/environment/2026/nov/21/china-commits-low-carbon-electrification-help-others-improve",
-      "published": "2026-11-21T09:47:57+00:00",
-      "source": "The Guardian",
-      "region": "Global",
-      "region_key": "all"
-    },
-    {
-      "title": "Russian projectiles hit Poland as NATO tensions rise",
-      "summary": "Three Russian projectiles came down in Poland on Friday, prompting NATO to condemn what it called a grave violation of Polish airspace. A suspected jet-powered drone and a missile struck separate loca",
-      "url": "https://www.france24.com/en/russian-projectiles-hit-poland-as-nato-tensions-rise",
-      "published": "2026-11-21T09:47:05+00:00",
-      "source": "France 24",
-      "region": "Global",
-      "region_key": "all"
-    },
-    {
-      "title": "Internet provider expects submarine cable repairs to be completed by Dec 6",
-      "summary": "Internet service provider Transworld Associates has said repair work on an affected international submarine cable is expected to be completed by December 6, with users likely to experience slower inte",
-      "url": "https://www.dawn.com/news/2046093/internet-provider-expects-submarine-cable-repairs-to-be-completed-by-dec-6",
-      "published": "2026-11-21T09:43:53+05:00",
-      "source": "Dawn",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "EU, UK reach reset deal after Brexit",
-      "summary": "The UK and the EU signed three agreements on Friday at a summit in Brussels, marking a new effort to reset post-Brexit relations. The deals aim to reduce red tape for food exports, link emissions trad",
-      "url": "https://www.france24.com/en/eu-uk-reach-reset-deal-after-brexit",
-      "published": "2026-11-21T09:43:42+00:00",
-      "source": "France 24",
-      "region": "Global",
-      "region_key": "all"
-    },
-    {
-      "title": "Russian attacks in Sumy region leaves three injured over past day",
-      "summary": "Three civilians were injured in Russian attacks in the Sumy region over the past 24 hours.",
-      "url": "https://www.ukrinform.net/rubric-ato/4187056-russian-attacks-in-sumy-region-leaves-three-injured-over-past-day.html",
-      "published": "2026-11-21T09:36:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "Iran says it downed US drones over Hormuz as bid to end war remains stalled",
-      "summary": "Iran reiterates conditions for Hormuz reopening as US slaps sanctions on four Iranians it says acted as &#039;oil trustees&#039;.",
-      "url": "https://www.aljazeera.com/news/2026/11/21/irans-irgc-downs-us-drone-over-hormuz-as-efforts-to-end-war-remain-stalled?traffic_source=rss",
-      "published": "2026-11-21T09:30:24+00:00",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Fire sprinkler sprays water at flame-covered sign in China",
-      "summary": "An automatic sprinkler system repeatedly sprayed a barbecue sign depicting flames at China’s Wanlong Ski Resort.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/fire-sprinkler-sprays-water-at-flame-covered-sign-in-china?traffic_source=rss",
-      "published": "2026-11-21T09:20:40+00:00",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Air defense neutralizes 117 of 148 Russian drones launched against Ukraine overnight",
-      "summary": "Ukraine's air defense forces neutralized 117 of the 148 drones launched by Russian forces against Ukraine since the evening of November 20.",
-      "url": "https://www.ukrinform.net/rubric-ato/4187055-air-defense-neutralizes-117-of-148-russian-drones-launched-against-ukraine-overnight.html",
-      "published": "2026-11-21T09:17:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "French police officers guilty of Michel Zecler assault: What happens now?",
-      "summary": "Officers dealt more than 30 blows to the Black music producer in what the court ruled was a racially motivated crime.",
-      "url": "https://www.aljazeera.com/news/2026/11/21/french-police-officers-guilty-of-michel-zecler-assault-what-happens-now?traffic_source=rss",
-      "published": "2026-11-21T09:12:14+00:00",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Russian forces attack Dnipropetrovsk region nearly 10 times since evening: Two killed, 55 injured",
-      "summary": "Since the evening of November 20, Russian forces have attacked five districts of the Dnipropetrovsk region nearly 10 times using drones and missiles. Two people were killed and 55 injured. Children we",
-      "url": "https://www.ukrinform.net/rubric-ato/4187053-russian-forces-attack-dnipropetrovsk-region-nearly-10-times-since-evening-two-killed-55-injured.html",
-      "published": "2026-11-21T08:59:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "Gujranwala, Multan overtake Lahore in air pollution",
-      "summary": "LAHORE: Heavy smog pushed air quality in several Punjab cities into the hazardous category on Friday, with Lahore recording an hourly AQI reading of 465 between 7am and 8am, while Gujranwala and Multa",
-      "url": "https://www.dawn.com/news/2046020/gujranwala-multan-overtake-lahore-in-air-pollution",
-      "published": "2026-11-21T08:55:24+05:00",
-      "source": "Dawn",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "UK, France and China vote against UAE's Lana Nusseibeh at UN",
-      "summary": "UK, France and China vote against UAE's Lana Nusseibeh at UN\n\n    \n    \n\n        \n    \n                Lana Nusseibeh's bid to become the next secretary-general of the United Nations suffered a setbac",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-france-and-china-vote-against-uaes-lana-nusseibeh-un",
-      "published": "2026-11-21T08:52:00+00:00",
-      "source": "Middle East Eye",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Saudi-led coalition says downed 3 Houthi missiles headed for Riyadh",
-      "summary": "Yemen's Houthis said on X that they were striking targets across Saudi Arabia, including in Riyadh",
-      "url": "https://www.thehindu.com/news/international/saudi-led-coalition-says-downed-3-houthi-missiles-headed-for-riyadh/article71727179.ece",
-      "published": "2026-11-21T08:51:27+05:30",
-      "source": "The Hindu",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Illicit alcohol kills 11, poisons 180 in northeast India’s Manipur state",
-      "summary": "Manipur&#039;s chief minister orders a probe into the incident, saying those responsible will be arrested and punished.",
-      "url": "https://www.aljazeera.com/news/2026/11/21/suspected-toxic-alcohol-kills-at-least-11-people-in-northeast-india?traffic_source=rss",
-      "published": "2026-11-21T08:48:54+00:00",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "China’s used smartphone trade expands to South Asia and Africa",
-      "summary": "As the world's largest smartphone producer, China discards over 400 million devices annually and they are being snapped up by buyers from Africa and South Asia.",
-      "url": "http://www.africanews.com/2026/11/21/chinas-used-smartphone-trade-expands-to-south-asia-and-africa/",
-      "published": "2026-11-21T08:48:34+00:00",
-      "source": "Africanews",
-      "region": "Africa",
-      "region_key": "africa"
-    },
-    {
-      "title": "Swimmer braves tanker attacks to expose Hormuz contamination",
-      "summary": "As tankers burned in Hormuz, swimmer Lewis Pugh exposed another casualty of the US-Israeli war on Iran: marine life.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/swimmer-braves-tanker-attacks-to-expose-hormuz-contamination?traffic_source=rss",
-      "published": "2026-11-21T08:39:35+00:00",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Injury toll after Russian attacks in Kharkiv region rises to 11, including two children",
-      "summary": "The number of people injured in Russian attacks in the Kharkiv region has risen to 11, including two children.",
-      "url": "https://www.ukrinform.net/rubric-ato/4187050-injury-toll-after-russian-attacks-in-kharkiv-region-rises-to-11-including-two-children.html",
-      "published": "2026-11-21T08:38:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "Muslim populations",
-      "summary": "BY 2035, Muslims will overtake Christians to become the largest religious group in the world, according to the Pew Research Centre’s report The Future of World Religions: Population Growth Projections",
-      "url": "https://www.dawn.com/news/2046075/muslim-populations",
-      "published": "2026-11-21T08:36:07+05:00",
-      "source": "Dawn",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "China has real economic troubles, ‘Japanification’ not among them",
-      "summary": "If one manifestation of the economic difficulties Japan faced from the 1990s was falling inflation and bond yields, then China is falling into the same malaise.\nStarting with longer maturities, intere",
-      "url": "https://www.scmp.com/opinion/china-opinion/article/3374957/china-has-real-economic-troubles-japanification-not-among-them",
-      "published": "2026-11-21T08:30:06+00:00",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Russian army loses another 1,730 personnel, two air defense systems in war against Ukraine",
-      "summary": "Russia's total combat losses since the beginning of its full-scale invasion of Ukraine on February 24, 2022, through November 21, 2026, are estimated at approximately 1,634,860 personnel, including 1,",
-      "url": "https://www.ukrinform.net/rubric-ato/4187049-russian-army-loses-another-1730-personnel-two-air-defense-systems-in-war-against-ukraine.html",
-      "published": "2026-11-21T08:17:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "How railway training helps China’s ties with African partners stay on track",
-      "summary": "For a group of Guinean railway workers, the track to driving trains runs through China, where they are learning to operate locomotives for the massive Simandou iron ore project.\nUnder the Simandou Aca",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3375284/how-railway-training-helps-chinas-ties-african-partners-stay-track",
-      "published": "2026-11-21T08:00:15+00:00",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Morning update",
-      "summary": "Morning update\n\n    \n    \n\n        \n    \n                Good morning, Middle East Eye readers,\n\nIf you are just joining us, here are the key developments from across the region and beyond:\n\n* Saudi-l",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-676",
-      "published": "2026-11-21T07:51:32+00:00",
-      "source": "Middle East Eye",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "More than 50 settlements without electricity in Sarny district following Russian attack",
-      "summary": "More than 50 settlements in the Sarny district of the Rivne region have been left without electricity following a Russian attack. Ongoing air raid alerts are preventing repair crews from quickly addre",
-      "url": "https://www.ukrinform.net/rubric-ato/4187034-more-than-50-settlements-without-electricity-in-sarny-district-following-russian-attack.html",
-      "published": "2026-11-21T07:51:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "Fire at Iraqi power station leaves four dead, 30 injured",
-      "summary": "Fire at Iraqi power station leaves four dead, 30 injured\n\n    \n    \n\n        \n    \n                At least four people were killed and 30 injured in a fire at a power station in southern Iraq on Satu",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/fire-iraqi-power-station-leaves-four-dead-30-injured",
-      "published": "2026-11-21T07:44:09+00:00",
-      "source": "Middle East Eye",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Russia unlikely to increase traffic on Kerch Bridge even after repairs – Pletenchuk",
-      "summary": "Even if restoration work is carried out on the railway section of the Kerch Bridge, Russia is unlikely to risk increasing the load on it.",
-      "url": "https://www.ukrinform.net/rubric-ato/4187033-russia-unlikely-to-increase-traffic-on-kerch-bridge-even-after-repairs-pletenchuk.html",
-      "published": "2026-11-21T07:38:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "Seven Gazans wounded, one critically, in Israeli gunfire and air strikes",
-      "summary": "Seven Gazans wounded, one critically, in Israeli gunfire and air strikes \n\n    \n    \n\n        \n    \n                Seven Palestinians were injured, one of them critically, in Israeli gunfire and air ",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/seven-gazans-wounded-one-critically-israeli-gunfire-and-airstrikes",
-      "published": "2026-11-21T07:27:01+00:00",
-      "source": "Middle East Eye",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Abby Choi murder trial: ex-in-laws blame each other as 2 accounts of killing emerge",
-      "summary": "Three of slain Hong Kong socialite Abby Choi Tin-fung’s former in-laws have pointed fingers at one another in court regarding who killed her, while unanimously portraying her death as the result of a ",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3375315/abby-choi-murder-trial-ex-laws-blame-each-other-2-accounts-killing-emerge",
-      "published": "2026-11-21T07:26:42+00:00",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Xi, Trump agree military AI decisions must involve humans, Bessent says",
-      "summary": "Presidents Xi Jinping and Donald Trump agreed during talks at the Asia-Pacific Economic Cooperation summit that “humans should always be involved” in military decisions involving AI, according to US T",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3375321/xi-trump-agree-military-ai-decisions-must-involve-humans-bessent-says",
-      "published": "2026-11-21T07:17:15+00:00",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Kindergarten hit in Russian attack on Zaporizhzhia, man injured",
-      "summary": "A kindergarten was hit in a Russian attack on Zaporizhzhia. An elderly man was injured, and a fire broke out in a neighboring residential building.",
-      "url": "https://www.ukrinform.net/rubric-ato/4187032-kindergarten-hit-in-russian-attack-on-zaporizhzhia-man-injured.html",
-      "published": "2026-11-21T07:15:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "Around 700,000 displaced by volatile conflict in southern Ethiopia",
-      "summary": "NGO Islamic Relief says fighting between ethnic groups competing for land and wealth has seen widespread destruction of homes and disruption of services.",
-      "url": "http://www.africanews.com/2026/11/21/around-700000-displaced-by-volatile-conflict-in-southern-ethiopia/",
-      "published": "2026-11-21T07:13:49+00:00",
-      "source": "Africanews",
-      "region": "Africa",
-      "region_key": "africa"
-    },
-    {
-      "title": "Man convicted of arson over deadly 2025 Palisades fire in Los Angeles",
-      "summary": "A 30-year-old man has been convicted of causing one of the most destructive wildfires in the history of Los Angeles. The verdict came after the case was retried.",
-      "url": "https://www.dw.com/en/man-convicted-of-arson-over-deadly-2025-palisades-fire-in-los-angeles/a-80007933?maca=en-rss-en-world-4025-rdf",
-      "published": "2026-11-21T07:10:00+00:00",
-      "source": "DW",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "US Agriculture Department and FBI hit by cyberattacks, media report",
-      "summary": "Hackers breached systerms at the US Agriculture Department and the FBI, US media reported, amid a recent wave of major technology disruptions across the country.",
-      "url": "https://www.france24.com/en/americas/20261121-us-agriculture-department-fbi-hit-by-cyberattacks-media-report",
-      "published": "2026-11-21T07:01:04+00:00",
-      "source": "France 24",
-      "region": "Global",
-      "region_key": "all"
-    },
-    {
-      "title": "India wants the world’s pension billions. Will regulatory hurdles slow the bet?",
-      "summary": "Raghupati Mishra, a Mumbai-based management and financial consultant, is thrilled that the six-lane Shree Jagannath Expressway – backed and operated by a major Canadian pension fund between the Odisha",
-      "url": "https://www.scmp.com/week-asia/economics/article/3375263/india-wants-worlds-pension-billions-will-regulatory-hurdles-slow-bet",
-      "published": "2026-11-21T07:00:07+00:00",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Russia launches another attack on Kryvyi Rih, fire breaks out at industrial facility",
-      "summary": "Russian forces have launched another drone attack on Kryvyi Rih, sparking a fire at an industrial facility.",
-      "url": "https://www.ukrinform.net/rubric-ato/4187031-russia-launches-another-attack-on-kryvyi-rih-fire-breaks-out-at-industrial-facility.html",
-      "published": "2026-11-21T06:58:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "Israeli gunfire injures woman, child in Khan Younis area of Gaza",
-      "summary": "Israeli gunfire injures woman, child in Khan Younis area of Gaza\n\n    \n    \n\n        \n    \n                A woman and child were hit by Israeli gunfire in an area outside Israeli control, south of Kh",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-gunfire-injures-woman-child-khan-younis-area-gaza",
-      "published": "2026-11-21T06:54:16+00:00",
-      "source": "Middle East Eye",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "French Senate approves police shootings law dubbed ‘licence to kill’ by critics",
-      "summary": "French senators gave final approval on Friday to a law presuming that police officers who use their weapons are acting lawfully, a proposal ‌that left-wing parliamentarians oppose and seek to challeng",
-      "url": "https://www.scmp.com/news/world/europe/article/3375320/french-senate-approves-police-shootings-law-dubbed-licence-kill-critics",
-      "published": "2026-11-21T06:44:44+00:00",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Rights group calls for ban on white phosphorus, cites Israel's use in Gaza",
-      "summary": "Rights group calls for ban on white phosphorus, cites Israel's use in Gaza\n\n    \n    \n\n        \n    \n                Cairo-based rights group,&nbsp;Maat for Peace, Development and Human Rights, has ca",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/rights-group-calls-ban-white-phosphorus-cites-israels-use-gaza",
-      "published": "2026-11-21T06:44:03+00:00",
-      "source": "Middle East Eye",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "'To us, he is enemy and murderer': Zelensky on Putin, whom Trump called friend",
-      "summary": "Ukrainian President Volodymyr Zelensky said he considers Russian dictator Vladimir Putin a murderer and an enemy of Ukraine, after US President Donald Trump referred to Putin as his friend.",
-      "url": "https://www.ukrinform.net/rubric-polytics/4187030-to-us-he-is-enemy-and-murderer-zelensky-on-putin-whom-trump-called-friend.html",
-      "published": "2026-11-21T06:41:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "Man, 61, arrested over fake Chanel, Dior perfumes sold in alleged scam run by his son",
-      "summary": "A 61-year-old Hong Kong man has been arrested on suspicion of selling fake luxury perfume in an online scam operation that made more than HK$6 million (US$765,500) in illicit profits since 2023.\nCusto",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3375319/man-61-arrested-over-fake-chanel-dior-perfumes-sold-alleged-scam-run-his-son",
-      "published": "2026-11-21T06:37:59+00:00",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "UN talks pledge to draft ‘killer robot’ rules by 2028 after Russian pushback",
-      "summary": "UN talks on regulating weapons with little or no human oversight ended on Saturday with a pledge ‌for further discussions to develop new rules within two years, an outcome weakened by Russia’s opposit",
-      "url": "https://www.scmp.com/news/world/europe/article/3375318/un-talks-pledge-draft-killer-robot-rules-2028-after-russian-pushback",
-      "published": "2026-11-21T06:32:12+00:00",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Israel, Russia, US oppose UN members talks about regulating 'killer robots' by 2028",
-      "summary": "Proponents had called for legally binding rules within a short timeframe to regulate weapons systems that can identify and engage targets with varying degrees of autonomy.",
-      "url": "https://www.jpost.com/international/article-915624",
-      "published": "2026-11-21T06:20:39+00:00",
-      "source": "Jerusalem Post",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "'Cycle of conflicts must end': Leaders and experts call for cooperation on Middle East conflicts",
-      "summary": "'Cycle of conflicts must end': Leaders and experts call for cooperation on Middle East conflicts\n\n    \n    \n\n        \n    \n                Regional and international leaders and experts called for dia",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-turkey-call-regional-security-cooperation-naples-meet",
-      "published": "2026-11-21T06:19:02+00:00",
-      "source": "Middle East Eye",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Rain expected across Ukraine today, temperatures up to 14°C",
-      "summary": "Light rain is expected across Ukraine on Saturday, November 21, with wind gusts reaching up to 20 m/s.",
-      "url": "https://www.ukrinform.net/rubric-society/4187029-rain-expected-across-ukraine-today-temperatures-up-to-14c.html",
-      "published": "2026-11-21T06:18:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "Israel proposes new space law requiring permits for satellite launches, sales, and asteroid mining",
-      "summary": "The drafted law also addresses legal responsibility for damage caused by space activities, including potential accidents involving satellites and other spacecraft.",
-      "url": "https://www.jpost.com/science/space/article-915623",
-      "published": "2026-11-21T06:12:28+00:00",
-      "source": "Jerusalem Post",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Using IDs to check concert tickets, combat scalping could slow entry: tourism chief",
-      "summary": "Hong Kong’s tourism chief has warned that requiring fans to show identity cards that match the names on their concert tickets to combat scalping could slow entry at venues, saying arrangements would n",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3375317/using-ids-check-concert-tickets-combat-scalping-could-slow-entry-tourism-chief",
-      "published": "2026-11-21T06:07:13+00:00",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "China’s EV adoption rate to top 70% as petrol cars take brunt of drop in overall sales",
-      "summary": "Seven out of 10 car buyers in mainland China this month will opt for electric vehicles (EVs), as petrol-guzzling options fall further out of favour in the world’s largest market, according to an indus",
-      "url": "https://www.scmp.com/business/china-business/article/3375236/chinas-ev-adoption-rate-top-70-petrol-cars-take-brunt-drop-overall-sales",
-      "published": "2026-11-21T06:00:09+00:00",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Yemen’s Houthis launch strikes on Riyadh after Saudi coalition ‘special operation’",
-      "summary": "Yemen’s Houthis launched strikes on the Saudi capital Riyadh on Saturday, after vowing reprisals for a “special operation” by the Saudi-led coalition fighting them.\nSaudi Arabia has been battling a su",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3375314/yemens-houthis-launch-strikes-riyadh-after-saudi-coalition-special-operation",
-      "published": "2026-11-21T05:40:01+00:00",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Russia launches up to 200 attack drones nightly and more than 100 during the day – Ihnat",
-      "summary": "Russian forces are attacking Ukraine with strike drones virtually around the clock, launching more than 100 during the day and up to 200 at night. On some days, jet-powered UAVs account for as much as",
-      "url": "https://www.ukrinform.net/rubric-ato/4186874-russia-launches-up-to-200-attack-drones-nightly-and-more-than-100-during-the-day-ihnat.html",
-      "published": "2026-11-21T05:22:00+02:00",
-      "source": "Ukrinform",
-      "region": "Europe",
-      "region_key": "europe"
-    },
-    {
-      "title": "Gaza Board of Peace says it will hand keys to UN if Israel fails to honour commitments",
-      "summary": "Gaza Board of Peace says it will hand keys to UN if Israel fails to honour commitments\n\n    \n    \n\n        \n    \n                A senior adviser to the Donald Trump-appointed Gaza Peace Council has w",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-board-peace-says-it-will-hand-keys-un-if-israel-fails-honour",
-      "published": "2026-11-21T05:11:39+00:00",
-      "source": "Middle East Eye",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Deal on duty-free Swiss exports to China a boon for Hong Kong, top diplomat says",
-      "summary": "The scrapping of tariffs on almost all Swiss exports to China will give Hong Kong’s finance, logistics and legal sectors a boost, the top Swiss diplomat in the city has said, as the European nation se",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3375311/deal-duty-free-swiss-exports-china-boon-hong-kong-top-diplomat-says",
-      "published": "2026-11-21T05:08:48+00:00",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Israel's economy surges as GDP per capita rises 4.3%, but cost of living remains high - analysis",
-      "summary": "One of the main factors supporting higher living standards is the slowdown in inflation, which has helped increase real wages, meaning earnings adjusted for changes in consumer prices.",
-      "url": "https://www.jpost.com/business-and-innovation/article-915621",
-      "published": "2026-11-21T05:01:48+00:00",
-      "source": "Jerusalem Post",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "‘So what if there’s a hole? It hasn’t collapsed’: Kyiv residents unbothered by Russian attacks on city’s bridges",
-      "summary": "Despite dodging tears in the tarmac, people are confident in city’s infrastructure – and will not worry about what has not happened yetMykola expects to drive his battered beige passenger minibus 20 t",
-      "url": "https://www.theguardian.com/world/2026/nov/21/kyiv-russian-attacks-bridges",
-      "published": "2026-11-21T05:00:50+00:00",
-      "source": "The Guardian",
-      "region": "Global",
-      "region_key": "all"
-    },
-    {
-      "title": "Tourists are throwing fewer coins into Rome’s Trevi fountain – is €2 entry fee to blame?",
-      "summary": "Charity that collects the coins says donations are down by £200,000 after a barrier was put in place to restrict accessWhen Jeff Clinton, an American visiting Rome with his wife for the first time, fo",
-      "url": "https://www.theguardian.com/world/2026/nov/21/charity-hit-coin-throwing-rome-trevi-fountain-caritas-italy",
-      "published": "2026-11-21T05:00:49+00:00",
-      "source": "The Guardian",
-      "region": "Global",
-      "region_key": "all"
-    },
-    {
-      "title": "Teenager allegedly organised arsons and kidnapping on Signal during Melbourne hospitality wars",
-      "summary": "Victoria police say boy, 17, communicated with offenders under username ‘Onepercent’Get our breaking news email, free app or daily news podcastVictorian police allege a 17-year-old boy tasked others t",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/21/teenager-allegedly-organised-arsons-and-kidnapping-on-signal-during-melbourne-hospitality-wars-ntwnfb",
-      "published": "2026-11-21T04:44:00+00:00",
-      "source": "The Guardian",
-      "region": "Global",
-      "region_key": "all"
-    },
-    {
-      "title": "Saudi-led coalition intercepts three Houthi missiles headed for Riyadh",
-      "summary": "Saudi Arabia issues emergency alerts in Riyadh for third night in row, as the Houthis threaten ports and power station.",
-      "url": "https://www.aljazeera.com/news/2026/11/21/saudi-led-coalition-intercepts-three-houthi-missiles-headed-for-riyadh?traffic_source=rss",
-      "published": "2026-11-21T04:32:07+00:00",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Airstrikes target two districts in Yemen's Taiz, Houthi media says",
-      "summary": "Airstrikes target two districts in Yemen's Taiz, Houthi media says\n\n    \n    \n\n        \n    \n                Air strikes have targeted Mokha and&nbsp;al-Shamayatayn districts in Taiz governorate of Ye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/airstrikes-target-two-districts-yemens-taiz-houthi-media-says",
-      "published": "2026-11-21T04:24:13+00:00",
-      "source": "Middle East Eye",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Rohingya who escaped Myanmar’s genocide tell their stories",
-      "summary": "Survivors recount rivers red with blood and burning nearby villages serving as an urgent warning to flee their homesSmoke was often the signal to run – seen from a distance, it was the indication for ",
-      "url": "https://www.theguardian.com/world/2026/nov/21/rohingya-who-escaped-myanmars-genocide-tell-their-stories",
-      "published": "2026-11-21T04:00:47+00:00",
-      "source": "The Guardian",
-      "region": "Global",
-      "region_key": "all"
-    },
-    {
-      "title": "A steadier US-China relationship still leaves Southeast Asia on guard",
-      "summary": "Even as Washington and Beijing seek greater stability in their relationship, tensions involving China and US allies and partners in Southeast Asia can and do persist. On September 24, while Chinese Pr",
-      "url": "https://www.scmp.com/week-asia/opinion/article/3375242/steadier-us-china-relationship-still-leaves-southeast-asia-guard",
-      "published": "2026-11-21T04:00:14+00:00",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Tanks, drone and anti-drone vehicles spotted at Zhuhai air show site",
-      "summary": "New vehicles for drone and anti-drone warfare have been spotted at the site where the Zhuhai air show will be held next month, reflecting China’s push to integrate hi-tech platforms on land battlefiel",
-      "url": "https://www.scmp.com/news/china/article/3375197/tanks-drone-and-anti-drone-vehicles-spotted-zhuhai-air-show-site",
-      "published": "2026-11-21T04:00:12+00:00",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Israel has not acted on calls to protect Palestinian olive farmers, Ocha says",
-      "summary": "Israel has not acted on calls to protect Palestinian olive farmers, Ocha says\n\n    \n    \n\n        \n    \n                Calls on the Israeli authorities to protect Palestinian olive farmers and ensure",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-has-not-acted-calls-protect-palestinian-olive-farmers-ocha-says",
-      "published": "2026-11-21T03:55:26+00:00",
-      "source": "Middle East Eye",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Hong Kong commerce chief ‘cautiously optimistic’ after China-US-Russia peace declaration",
-      "summary": "The China-US-Russia joint peace declaration at the Apec Summit sent a positive message about the global and local economies, but Hong Kong should remain “cautiously optimistic” as problems could not b",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3375308/hong-kong-commerce-chief-cautiously-optimistic-after-china-us-russia-peace-declaration",
-      "published": "2026-11-21T03:55:19+00:00",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Jerusalem to Tel Aviv trains to increase to three per hour as Israel Railways expands service",
-      "summary": "Jerusalem's high-speed railway will receive its first major frequency upgrade since opening in 2018, with three trains per hour during peak periods starting November 29.",
-      "url": "https://www.jpost.com/israel-news/article-915618",
-      "published": "2026-11-21T03:45:45+00:00",
-      "source": "Jerusalem Post",
-      "region": "Middle East",
-      "region_key": "middle-east"
-    },
-    {
-      "title": "Japan’s ‘Rabbit Island’ draws tourists with fluffy bunnies and dark wartime past",
-      "summary": "Stepping onto an island in western Japan, tourists squeal with joy at the sight of hundreds of fluffy rabbits, but few realise the land was once home to a secret chemical weapons factory for the count",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3375307/japans-rabbit-island-draws-tourists-fluffy-bunnies-and-dark-wartime-past",
-      "published": "2026-11-21T03:25:40+00:00",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "region_key": "asia"
-    },
-    {
-      "title": "Israel to introduce new speed cameras in 2027, monitoring drivers across 125 road sections",
-      "summary": "New speed cameras planned for 125 road sections across Israel will measure average speeds over several kilometers, aiming to curb dangerous driving and improve road safety from early 2027.",
-      "url": "https://www.jpost.com/israel-news/article-915617",
-      "published": "2026-11-21T03:21:09+00:00",
-      "source": "Jerusalem Post",
       "region": "Middle East",
       "region_key": "middle-east"
     },
@@ -121974,24 +122613,6 @@
       "region_key": "all"
     },
     {
-      "title": "Keeping America Out: Revisiting China’s Deterrence Strategy for Taiwan",
-      "summary": "In 2025, Joel Wuthnow wrote &#8220;How China Could Counter U.S. Intervention in War Over Taiwan,&#8221; arguing that Beijing&#8217;s best option might be to deter Washington from coming to Taiwan&#821",
-      "url": "https://warontherocks.com/keeping-america-out-revisiting-chinas-deterrence-strategy-for-taiwan/",
-      "published": "2026-11-17T18:30:16+00:00",
-      "source": "War on the Rocks",
-      "region": "Global",
-      "region_key": "all"
-    },
-    {
-      "title": "Spending Isn’t Deterrence: Fixing Germany’s Procurement Machine",
-      "summary": "In 2026, Germany is spending a record &#8364;125 billion on defense, second only to the United States among NATO allies, and its core defense budget is set to reach &#8364;170 billion by 2029. Its mil",
-      "url": "https://warontherocks.com/cogs-of-war/spending-isnt-deterrence-fixing-germanys-procurement-machine/",
-      "published": "2026-11-17T09:00:48+00:00",
-      "source": "War on the Rocks",
-      "region": "Global",
-      "region_key": "all"
-    },
-    {
       "title": "Houthi rebel advance in Yemen may further destabilise global economy",
       "summary": "The Iran-backed Houthis are gaining ground and their advance could have dangerous consequences, writes the BBC's security correspondent.",
       "url": "https://www.bbc.co.uk/news/articles/cmy97qperq9eo?at_medium=RSS&at_campaign=rss",
@@ -122008,15 +122629,6 @@
       "source": "BBC",
       "region": "Africa",
       "region_key": "africa"
-    },
-    {
-      "title": "Vinícius Jr sends message to Sudan boy who received prosthetic legs after BBC report sparks appeal",
-      "summary": "Double amputee Zaher told the BBC last year about his favourite footballer and a dream of being able to walk again.",
-      "url": "https://www.bbc.co.uk/news/articles/cqm26mmpp2p1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-11T00:19:42+00:00",
-      "source": "BBC",
-      "region": "Americas",
-      "region_key": "americas"
     },
     {
       "title": "US midterm results spark fears in Israel over future of two countries' ties",
